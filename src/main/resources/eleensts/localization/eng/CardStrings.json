@@ -1,0 +1,345 @@
+{
+  "${modID}:HammerDraw": {
+    "NAME": "Hammerspace Draw",
+    "DESCRIPTION": "Exhaust. NL Draw !M! cards.",
+    "UPGRADE_DESCRIPTION": "Draw !M! cards."
+  },
+  "${modID}:StrikeEleen": {
+    "NAME": "Strike",
+    "DESCRIPTION": "Deal !D! damage." ,
+    "UPGRADE_DESCRIPTION": "Deal !D! damage."
+  },
+  "${modID}:DefendEleen": {
+    "NAME": "Block",
+    "DESCRIPTION": "Gain !B! Block.",
+    "UPGRADE_DESCRIPTION": "Gain !B! Block."
+  },
+  "${modID}:DoubleTap": {
+    "NAME": "Double Tap",
+    "DESCRIPTION": "Deal !D! damage to one enemy twice. Grants eleensts:Hawk's_Eye at a !M!% chance.",
+    "UPGRADE_DESCRIPTION": "Deal !D! damage to one enemy twice. Grants eleensts:Hawk's_Eye at a !M!% chance."
+  },
+  "${modID}:StatusCardBlock": {
+    "NAME": "Prestidigitation",
+    "DESCRIPTION": "Whenever you draw a Status card, Exhaust it and invert it: NL Burn: 6 dmg. Dazed: Draw 1. Slimed: +1 [E]. Void: +2 [E]. Wound/Other: 5 Block.",
+    "UPGRADE_DESCRIPTION": "Whenever you draw a Status card, Exhaust it and invert it: NL Burn: 9 dmg. Dazed: Draw 2. Slimed: +2 [E]. Void: +3 [E]. Wound/Other: 8 Block."
+  },
+  "${modID}:Mending": {
+    "NAME": "Restitch",
+    "DESCRIPTION": "Exhaust. NL Ethereal. NL Gain 10 Regen. If this is the last card in hand, gain 20 instead.",
+    "UPGRADE_DESCRIPTION": "Exhaust. NL Gain 11 Regen. If this is the last card in hand, gain 22 instead."
+  },
+  "${modID}:Protect": {
+    "NAME": "Blood Protectra",
+    "DESCRIPTION": "If you were to take HP damage, take half of it instead for 3 turns. Pay 5 HP.",
+    "UPGRADE_DESCRIPTION": "If you were to take HP damage, take half of it instead for 4 turns. Pay 3 HP."
+  },
+  "${modID}:Shell": {
+    "NAME": "Blood Shell",
+    "DESCRIPTION": "Gain 3 Artifact. Pay 5 HP.",
+    "UPGRADE_DESCRIPTION": "Gain 4 Artifact. Pay 4 HP."
+  },
+  "${modID}:Unstitch":{
+  "NAME": "Unstitch",
+  "DESCRIPTION": "Deal !D! to one enemy, ignoring Block. Other enemies take 2 damage.",
+  "UPGRADE_DESCRIPTION": "Deal !D! to one enemy, ignoring block. Other enemies take 4 damage."
+  },
+  "${modID}:Seamrip": {
+    "NAME": "Seamrip",
+    "DESCRIPTION": "Pay 5 HP. Deal !D! damage to one enemy. This deals splash equal to half the damage to all other enemies.",
+    "UPGRADE_DESCRIPTION": "Pay 3 HP. Deal !D! damage to one enemy. This deals splash equal to half the damage to all other enemies."
+  },
+  "${modID}:VorpalNeedle": {
+    "NAME": "Vorpal Needle",
+    "DESCRIPTION": "Deal !D! damage. Deals !M! additional damage for each previous time you played Vorpal Needle this combat.",
+    "UPGRADE_DESCRIPTION": "Deal !D! damage. Deals !M! additional damage for each previous time you played Vorpal Needle this combat."
+  },
+  "${modID}:Concentrate": {
+    "NAME": "Concentrate",
+    "DESCRIPTION": "As an additional cost, discard your hand. On your next turn, play your next Attack card twice.",
+    "UPGRADE_DESCRIPTION": "As an additional cost, discard your hand. On your next turn, play your next Attack card three times."
+  },
+  "${modID}:PridefulStance": {
+    "NAME": "Prideful Stance",
+    "DESCRIPTION": "Whenever you lose HP during your turn, gain that much block.",
+    "UPGRADE_DESCRIPTION": "Whenever you lose HP during your turn, gain twice that much block."
+  },
+  "${modID}:Agi": {
+    "NAME": "Eleen Agi",
+    "DESCRIPTION": "Deal !D! damage. Gain eleensts:Astral_Fire.",
+    "UPGRADE_DESCRIPTION": "Deal !D! damage. Gain eleensts:Astral_Fire. If Fatal, Heal HP equal to the Overkill damage."
+  },
+  "${modID}:Bufu": {
+    "NAME": "Eleen Bufu",
+    "DESCRIPTION": "Deal !D! damage. Gain !B! Block.",
+    "UPGRADE_DESCRIPTION": "Innate. NL Deal !D! damage. Gain !B! Block."
+  },
+  "${modID}:Zio": {
+    "NAME": "Eleen Zio",
+    "DESCRIPTION": "Deal !D! damage to random enemies 3 times.",
+    "UPGRADE_DESCRIPTION": "Deal !D! damage to random enemies 4 times."
+  },
+  "${modID}:EleenBio": {
+    "NAME": "Bio",
+    "DESCRIPTION": "Apply !M! Poison.",
+    "UPGRADE_DESCRIPTION": "Exhaust. NL Apply !M! Poison. Heal 5 HP."
+  },
+  "${modID}:EleenMiasma": {
+    "NAME": "Miasma",
+    "DESCRIPTION": "Apply !M! Poison. If the last card played was Bio, apply !eleensts:BONUS! more.",
+    "UPGRADE_DESCRIPTION": "Apply !M! Poison. If the last card played was Bio, apply !eleensts:BONUS! more."
+  },
+  "${modID}:AkhMorn": {
+    "NAME": "Akh Morn",
+    "DESCRIPTION": "Exhaust. Deal !D! to one enemy. All other enemies take 50% of the damage dealt. NL Apply Vulnerable 3.",
+    "UPGRADE_DESCRIPTION": "Deal !D! to one enemy. All other enemies take 50% of the damage dealt. NL Apply Vulnerable 4."
+  },
+  "${modID}:Adloquium": {
+    "NAME": "Adloquium",
+    "DESCRIPTION": "Exhaust, Innate. NL Gain !B! Block. Heal !eleensts:H! HP. Has a 5% chance to give double its effect.",
+    "UPGRADE_DESCRIPTION": "Exhaust, Innate. NL Gain !B! Block. Heal !eleensts:H! HP. Has a 5% chance to give triple its effect."
+  },
+  "${modID}:RagingStrikes": {
+    "NAME": "Raging Strikes",
+    "DESCRIPTION": "Pay 3 HP. For 3 turns, gain 3 Strength.",
+    "UPGRADE_DESCRIPTION": "Innate. NL Pay 3 HP. For 3 turns, gain 4 Strength."
+  },
+  "${modID}:HeavyShot": {
+    "NAME": "Heavy Shot",
+    "DESCRIPTION": "Deal !D! damage. Grants eleensts:Hawk's_Eye at a !M!% chance (100% if the last card played was a Strike).",
+    "UPGRADE_DESCRIPTION": "Deal !D! damage. Grants eleensts:Hawk's_Eye at a !M!% chance (100% if the last card played was a Strike)."
+  },
+  "${modID}:RefulgentArrow": {
+    "NAME": "Refulgent Arrow",
+    "DESCRIPTION": "Can only be used when you have eleensts:Hawk's_Eye. Deal !D! damage.",
+    "UPGRADE_DESCRIPTION": "Can only be used when you have eleensts:Hawk's_Eye. Deal !D! damage. Draw 2.",
+    "EXTENDED_DESCRIPTION": [
+      "I need Hawk's Eye."
+    ]
+  },
+  "${modID}:TBlackNight":{
+  "NAME": "Blackest Night",
+    "DESCRIPTION": "Gain Block equal to 25% of your maximum HP. It doesn't expire for 3 turns.",
+    "UPGRADE_DESCRIPTION": "Gain Block equal to 30% of your maximum HP. It doesn't expire for 5 turns."
+},
+  "${modID}:FireII": {
+    "NAME": "Fire II",
+      "DESCRIPTION": "Deal !D! to all enemies. Gain eleensts:Astral_Fire.",
+      "UPGRADE_DESCRIPTION": "Deal !D! to all enemies. Gain eleensts:Astral_Fire."
+  },
+  "${modID}:FireIV": {
+    "NAME": "Fire IV",
+      "DESCRIPTION": "Deal !D! to one enemy. Removes and requires eleensts:Astral_Fire.",
+      "UPGRADE_DESCRIPTION": "Deal !D! to one enemy. Removes and requires eleensts:Astral_Fire.",
+      "EXTENDED_DESCRIPTION": [
+        "I can't cast that yet. I don't have Astral Fire."
+      ]
+  },
+  "${modID}:Conversion":{
+    "NAME": "Conversion",
+    "DESCRIPTION": "Pay 25% of your HP. Gain [E] [E] [E].",
+    "UPGRADE_DESCRIPTION": "Pay 15% of your HP. Gain [E] [E] [E].",
+    "EXTENDED_DESCRIPTION": [
+      "Using this would kill me."
+    ]
+  },
+  "${modID}:ViciousMockery": {
+    "NAME": "Vicious Mockery",
+    "DESCRIPTION": "Deal !D! damage. Apply 3 Frail and Weak.",
+    "UPGRADE_DESCRIPTION": "Deal !D! damage. Apply 4 Frail and Weak."
+  },
+  "${modID}:SilentAssist": {
+    "NAME": "Reflex: Silent II",
+    "DESCRIPTION": "eleensts:Assist. Exhaust. NL The Silent puts 4 Shivs into your hand.",
+    "UPGRADE_DESCRIPTION": "eleensts:Assist. Exhaust. NL The Silent puts 5 Shivs into your hand. Gain Envenom 2."
+  },
+  "${modID}:IroncladAssist": {
+    "NAME": "Pact: Ironclad",
+    "DESCRIPTION": "eleensts:Assist. NL The Ironclad gives you Demon Form. You pay !M! HP.",
+    "UPGRADE_DESCRIPTION": "eleensts:Assist. NL The Ironclad gives you Demon Form. You pay !M! HP."
+  },
+  "${modID}:DefectAssist": {
+    "NAME": "Pact: Defect Dark",
+    "DESCRIPTION": "eleensts:Assist. Exhaust. NL The Defect gives you an Orb Slot. Channel one Dark. Evoke it after 3 turns.",
+    "UPGRADE_DESCRIPTION": "eleensts:Assist. Exhaust. NL The Defect gives you two Orb Slots. Channel two Dark. Evoke every 3 turns."
+  },
+  "${modID}:WatcherAssist": {
+    "NAME": "Tagteam: Watcher",
+    "DESCRIPTION": "eleensts:Assist. Exhaust. NL The Watcher gives you !B! Block for each card in your hand.",
+    "UPGRADE_DESCRIPTION": "eleensts:Assist. Exhaust. NL The Watcher gives you !B! Block for each card in your hand. Shuffle 1 Miracle into your deck and discard pile."
+  },
+  "${modID}:BurnOut": {
+    "NAME": "Burn Out",
+    "DESCRIPTION": "Remove all buffs from yourself. Pay 5 HP. Deal !D! to one enemy.",
+    "UPGRADE_DESCRIPTION": "Remove all buffs from yourself. Pay 3 HP. Deal !D! to one enemy.",
+    "EXTENDED_DESCRIPTION": [
+      "I don't have any buffs...",
+      "I don't have enough HP..."
+    ]
+  },
+  "${modID}:DevilKickback": {
+    "NAME": "Devil's Kickback",
+    "DESCRIPTION": "Pay 10 HP. Gain 3 Thorns.",
+    "UPGRADE_DESCRIPTION": "Pay 5 HP. Gain 3 Thorns.",
+    "EXTENDED_DESCRIPTION": [
+      "I don't have enough HP..."
+    ]
+  },
+  "${modID}:BadBreath": {
+    "NAME": "Bad Breath",
+    "DESCRIPTION": "Exhaust. Deal !D! damage to all enemies 5 times. Apply Vulnerability 3, Weak 3, Frail 3, Poison 10.",
+    "UPGRADE_DESCRIPTION": "Deal !D! damage to all enemies 5 times. Apply Vulnerability 4, Weak 4, Frail 4, Poison 15."
+  },
+  "${modID}:Agidyne": {
+    "NAME": "Eleen Agidyne",
+    "DESCRIPTION": "Deal !D! damage for each Eleen Agi and Eleen Agi+ in your deck.",
+    "UPGRADE_DESCRIPTION": "Deal !D! damage for each Eleen Agi and Eleen Agi+ in your deck."
+  },
+  "${modID}:Bufudyne": {
+    "NAME": "Eleen Bufudyne",
+    "DESCRIPTION": "Deal !D! damage and gain !B! Block for each Eleen Bufu and Eleen Bufu+ in your deck.",
+    "UPGRADE_DESCRIPTION": "Deal !D! damage and gain !B! Block for each Eleen Bufu and Eleen Bufu+ in your deck."
+  },
+  "${modID}:Ziodyne": {
+    "NAME": "Eleen Ziodyne",
+    "DESCRIPTION": "Deal !D! damage for each Eleen Zio and Eleen Zio+ in your deck to 4 random enemies.",
+    "UPGRADE_DESCRIPTION": "Deal !D! damage for each Eleen Zio and Eleen Zio+ in your deck to 5 random enemies."
+  },
+  "${modID}:Freidyne": {
+    "NAME": "Eleen Freidyne",
+    "DESCRIPTION": "Deal !D! damage for each Attack card in your deck.",
+    "UPGRADE_DESCRIPTION": "Deal !D! damage for each Attack card in your deck."
+  },
+  "${modID}:EleenFester": {
+    "NAME": "Fester",
+    "DESCRIPTION": "Deal !D! damage. Deals !M! additional damage for each debuff on the enemy."
+  },
+  "${modID}:EleenShell": {
+    "NAME": "Shell",
+    "DESCRIPTION": "Exhaust. NL Gain !B! Block. Gain !M! Artifact."
+  },
+  "${modID}:EleenProtect": {
+    "NAME": "Protect",
+    "DESCRIPTION": "Halve all HP damage taken for !M! turn.",
+    "UPGRADE_DESCRIPTION": "Halve all HP damage taken for !M! turns."
+  },
+  "${modID}:Bloodweave": {
+    "NAME": "Bloodweave",
+    "DESCRIPTION": "Pay !M! HP. Gain !B! Block. Draw 1 card."
+  },
+  "${modID}:SiphonStitch": {
+    "NAME": "Siphon Stitch",
+    "DESCRIPTION": "Deal !D! damage. If you lost HP this turn, heal !M! HP."
+  },
+  "${modID}:BloodPact": {
+    "NAME": "Blood Pact",
+    "DESCRIPTION": "Whenever you lose HP during your turn, gain !M! temporary Strength."
+  },
+  "${modID}:IroncladSwing": {
+    "NAME": "Call: Ironclad",
+    "DESCRIPTION": "eleensts:Assist. NL Deal !D! damage. Apply !M! Vulnerable."
+  },
+  "${modID}:IroncladOffering": {
+    "NAME": "Reflex: Ironclad",
+    "DESCRIPTION": "eleensts:Assist. Exhaust. NL Pay !eleensts:HPC! HP. Gain [E] . Draw !M! cards."
+  },
+  "${modID}:SilentStep": {
+    "NAME": "Tagteam: Silent",
+    "DESCRIPTION": "eleensts:Assist. NL Gain !B! Block. Draw !M! cards."
+  },
+  "${modID}:SilentVolley": {
+    "NAME": "Reflex: Silent I",
+    "DESCRIPTION": "eleensts:Assist. NL Add !M! Shivs to your hand. Apply !M! Poison."
+  },
+  "${modID}:DefectSpark": {
+    "NAME": "Pact: Defect",
+    "DESCRIPTION": "eleensts:Assist. NL If you have no Orb Slots, gain 1 Orb Slot. Channel !M! Lightning."
+  },
+  "${modID}:DefectGlacier": {
+    "NAME": "Pact: Defect Frost",
+    "DESCRIPTION": "eleensts:Assist. NL If you have fewer than 2 Orb Slots, gain Orb Slots up to 2. Gain !B! Block. Channel !M! Frost."
+  },
+  "${modID}:WatcherEmptyFist": {
+    "NAME": "Call: Watcher Reverse",
+    "DESCRIPTION": "eleensts:Assist. NL Deal !D! damage. Exit your Stance."
+  },
+  "${modID}:WatcherFury": {
+    "NAME": "Call: Watcher",
+    "DESCRIPTION": "eleensts:Assist. NL Deal !D! damage !M! times. Enter Wrath."
+  },
+  "${modID}:Sharpcast": {
+    "NAME": "Sharpcast",
+    "DESCRIPTION": "Your next Attack costs 0 to play and is guaranteed to activate any chance-based effects."
+  },
+  "${modID}:CallSilent": {
+    "NAME": "Call: Silent",
+    "DESCRIPTION": "eleensts:Assist. NL Deal !D! damage. Apply !M! Poison and !eleensts:W! Weak."
+  },
+  "${modID}:TagteamIronclad": {
+    "NAME": "Tagteam: Ironclad",
+    "DESCRIPTION": "eleensts:Assist. NL Gain !B! Block. Whenever you are attacked this turn, deal !M! damage to the attacker."
+  },
+  "${modID}:TagteamDefect": {
+    "NAME": "Tagteam: Defect",
+    "DESCRIPTION": "eleensts:Assist. NL Gain !B! Block. Next turn, gain [E] ."
+  },
+  "${modID}:ReflexWatcher": {
+    "NAME": "Reflex: Watcher",
+    "DESCRIPTION": "eleensts:Assist. Exhaust. NL Scry !M!. Add !eleensts:MIR! Miracle into your hand.",
+    "UPGRADE_DESCRIPTION": "eleensts:Assist. Exhaust. NL Scry !M!. Add !eleensts:MIR! Miracles into your hand."
+  },
+  "${modID}:BloodRitual": {
+    "NAME": "Blood Ritual",
+    "DESCRIPTION": "Exhaust. Ethereal. NL Remove Blood Pact to gain 4 Ritual. Otherwise, gain 2 Ritual."
+  },
+  "${modID}:OrbShatter": {
+    "NAME": "Orb Shatter",
+    "DESCRIPTION": "If you have an Orb, Evoke it and gain 1 Assist Energy.",
+    "UPGRADE_DESCRIPTION": "If you have an Orb, Evoke it twice and gain 1 Assist Energy."
+  },
+  "${modID}:Zettaflare": {
+    "NAME": "Zettaflare",
+    "DESCRIPTION": "Pay 50% of your HP. Deal !M!x the number of cards in your deck in damage, distributed evenly among ALL enemies (rounded up). NL (Deals !D! each.)"
+  },
+  "${modID}:EleenHoly": {
+    "NAME": "Holy",
+    "DESCRIPTION": "Requires eleensts:Astral_Fire. NL Deal !D! damage to ALL enemies.",
+    "UPGRADE_DESCRIPTION": "Requires eleensts:Astral_Fire. NL Deal !D! damage and apply !M! Vulnerable to ALL enemies.",
+    "EXTENDED_DESCRIPTION": [
+      "I can't cast that yet. I don't have Astral Fire."
+    ]
+  },
+  "${modID}:DiaBraves": {
+    "NAME": "Dia (Braves Style)",
+    "DESCRIPTION": "Inflict !M! eleensts:Dia."
+  },
+  "${modID}:DiaDemons": {
+    "NAME": "Dia (Demons Style)",
+    "DESCRIPTION": "Exhaust. NL Heal !M! HP."
+  },
+  "${modID}:Enfire": {
+    "NAME": "Enfire",
+    "DESCRIPTION": "Your Strikes deal !M! additional damage and grant eleensts:Astral_Fire."
+  },
+  "${modID}:Enblizzard": {
+    "NAME": "Enblizzard",
+    "DESCRIPTION": "Your Strikes deal !M! additional damage and grant !M! Block."
+  },
+  "${modID}:Enwind": {
+    "NAME": "Enwind",
+    "DESCRIPTION": "Your Strikes deal !M! additional damage and apply 1 Weak."
+  },
+  "${modID}:Enthunder": {
+    "NAME": "Enthunder",
+    "DESCRIPTION": "Your Strikes deal !M! additional damage and apply 1 Vulnerable."
+  },
+  "${modID}:Garu": {
+    "NAME": "Eleen Garu",
+    "DESCRIPTION": "Deal !D! damage. Apply !M! Weak."
+  },
+  "${modID}:Garudyne": {
+    "NAME": "Eleen Garudyne",
+    "DESCRIPTION": "Deal !D! damage for each Eleen Garu and Eleen Garu+ in your deck. Apply !M! Weak."
+  }
+}
+

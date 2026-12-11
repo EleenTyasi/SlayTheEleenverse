@@ -1,0 +1,134 @@
+{
+  "${modID}:PrestidigitationPower": {
+    "NAME": "Prestidigitation",
+    "DESCRIPTIONS": [
+      "Whenever you draw a #yStatus card, #yExhaust it and invert its effect. NL #yBurn: Deal #b",
+      " damage to a random enemy. NL #yWound/Other: Gain #b",
+      " #yBlock. NL #yDazed: Draw #b",
+      ". NL #ySlimed: Gain #b",
+      " Energy. NL #yVoid: Gain #b",
+      " Energy."
+    ]
+  },
+  "${modID}:BloodProtectraPower": {
+    "NAME": "Protect",
+    "DESCRIPTIONS": [
+      "Halve all HP damage taken for #b",
+      " turn.",
+      " turns."
+    ]
+  },
+  "${modID}:ConcentratePower": {
+    "NAME": "Concentrate",
+    "DESCRIPTIONS": [
+      "Next turn, your next Attack is played #b",
+      "Your next Attack is played #b",
+      " times."
+    ]
+  },
+  "${modID}:PridefulStancePower": {
+    "NAME": "Prideful Stance",
+    "DESCRIPTIONS": [
+      "Whenever you lose HP during your turn, gain #yBlock equal to ",
+      "#b",
+      " times ",
+      "the HP lost."
+    ]
+  },
+  "${modID}:RagingStrikesPower": {
+    "NAME": "Raging Strikes",
+    "DESCRIPTIONS": [
+      "In #b",
+      " turn(s), lose #b",
+      " #yStrength."
+    ]
+  },
+  "${modID}:HawksEyePower": {
+    "NAME": "Hawk's Eye",
+    "DESCRIPTIONS": [
+      "For #b",
+      " turn, you may use #yRefulgent #yArrow.",
+      " turns, you may use #yRefulgent #yArrow."
+    ]
+  },
+  "${modID}:BlackestNightPower": {
+    "NAME": "Blackest Night",
+    "DESCRIPTIONS": [
+      "Your #yBlock does not expire at the start of your turn for the next #b",
+      " turn.",
+      " turns."
+    ]
+  },
+  "${modID}:AstralFirePower": {
+    "NAME": "Astral Fire",
+    "DESCRIPTIONS": [
+      "You can cast #yFire #yIV."
+    ]
+  },
+  "${modID}:DelayedEvokePower": {
+    "NAME": "Delayed Evoke",
+    "DESCRIPTIONS": [
+      "In #b",
+      " turn(s), #yEvoke your next Orb."
+    ]
+  },
+  "${modID}:BloodPactPower": {
+    "NAME": "Blood Pact",
+    "DESCRIPTIONS": [
+      "Whenever you lose HP during your turn, gain #b",
+      " temporary #yStrength."
+    ]
+  },
+  "${modID}:SharpcastPower": {
+    "NAME": "Sharpcast",
+    "DESCRIPTIONS": [
+      "Your next Attack costs #b0 and is guaranteed to activate any chance-based effects.",
+      "Your next #b",
+      " Attacks cost #b0 and are guaranteed to activate any chance-based effects."
+    ]
+  },
+  "${modID}:AssistEnergyPower": {
+    "NAME": "Assist Energy",
+    "DESCRIPTIONS": [
+      "You have #b",
+      "/#b",
+      " #yAssist Energy. Spent (1 per card) alongside normal Energy to play #yAssist cards. Gained by playing non-Assist Attacks."
+    ]
+  },
+  "${modID}:DiaPower": {
+    "NAME": "Dia",
+    "DESCRIPTIONS": [
+      "At the start of its turn, loses #b",
+      " HP. Does not decay."
+    ]
+  },
+  "${modID}:EnfirePower": {
+    "NAME": "Enfire",
+    "DESCRIPTIONS": [
+      "Your #yStrikes deal #b",
+      " additional damage and grant #yAstral #yFire."
+    ]
+  },
+  "${modID}:EnblizzardPower": {
+    "NAME": "Enblizzard",
+    "DESCRIPTIONS": [
+      "Your #yStrikes deal #b",
+      " additional damage and grant #b",
+      " #yBlock."
+    ]
+  },
+  "${modID}:EnwindPower": {
+    "NAME": "Enwind",
+    "DESCRIPTIONS": [
+      "Your #yStrikes deal #b",
+      " additional damage and apply #b1 #yWeak."
+    ]
+  },
+  "${modID}:EnthunderPower": {
+    "NAME": "Enthunder",
+    "DESCRIPTIONS": [
+      "Your #yStrikes deal #b",
+      " additional damage and apply #b1 #yVulnerable."
+    ]
+  }
+}

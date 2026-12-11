@@ -1,0 +1,33 @@
+{
+  "${modID}:MemoryFlinch": {
+    "NAME": "Memory Flinch",
+    "DESCRIPTIONS": [
+      "A sudden flash tears through your mind—the Council chamber, splinters of shattered wards, a council member collapsing beneath your threads. NL NL A sharp throb pulses behind your eyepatch.",
+      "You let the manic static flood your stitches. Your magic warps and reshapes itself in a burst of reckless power.",
+      "You force the memory down and steady your breathing. Your confidence in your own craft hardens.",
+      "Your claws dig into your own fabric until crimson thread unravels—and something darker stitches itself in its place."
+    ],
+    "OPTIONS": [
+      "[Embrace Mania] #rTake #r5 #rdamage. #gTransform #g3 #grandom #gcards #gand #gUpgrade #gthem.",
+      "[Repress] #rTake #r5 #rdamage. #gUpgrade #gPlushmagic #gProgenitor.",
+      "[Claw at herself] #rLose #r5 #rMax #rHP. #gObtain #ga #grandom #gUpgraded #gBlood #gcard.",
+      "[Leave]",
+      "[Locked] Requires Plushmagic Progenitor."
+    ]
+  },
+  "${modID}:TemporalSighting": {
+    "NAME": "Temporal Sighting",
+    "DESCRIPTIONS": [
+      "The air ahead shimmers like pulled thread. A quiet, familiar voice—your own, from further up the Spire—whispers reassurance and extends a single gift.",
+      "A glass vial materializes in your palm as the shimmer fades.",
+      "A faint halo of mana settles beside you, humming with unfamiliar resonance as a new spell weaves itself into your deck.",
+      "Something solid presses into your paws before the temporal echo vanishes."
+    ],
+    "OPTIONS": [
+      "[Potion] #gObtain #ga #grandom #gpotion.",
+      "[Orb Slot] #gGain #g1 #gOrb #gSlot #gand #ga #grandom #gOrb #gcard.",
+      "[Relic] #gObtain #ga #grandom #gnon-Boss #grelic.",
+      "[Leave]"
+    ]
+  }
+}

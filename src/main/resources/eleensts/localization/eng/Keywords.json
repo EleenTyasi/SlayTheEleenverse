@@ -1,0 +1,38 @@
+[
+  {
+    "PROPER_NAME": "Astral Fire",
+    "NAMES": [
+      "astral fire",
+      "astral_fire"
+    ],
+    "DESCRIPTION": "Enables casting Fire IV. Consumed when Fire IV is played.",
+    "COLOR": "ff7b29"
+  },
+  {
+    "PROPER_NAME": "Hawk's Eye",
+    "NAMES": [
+      "hawk's eye",
+      "hawk's_eye",
+      "hawks_eye"
+    ],
+    "DESCRIPTION": "Enables casting Refulgent Arrow while active.",
+    "COLOR": "ffd166"
+  },
+  {
+    "PROPER_NAME": "Assist",
+    "NAMES": [
+      "assist",
+      "assists"
+    ],
+    "DESCRIPTION": "Borrows another Spire hero's power. Costs 1 Assist Energy in addition to its normal Energy cost. Playing non-Assist Attacks grants 1 Assist Energy (max 3, resets each combat) if you have an Assist card. NL Call = Attack. NL Pact = Power. NL Reflex = Skill. NL Tagteam = Defensive Skill.",
+    "COLOR": "7ec8e3"
+  },
+  {
+    "PROPER_NAME": "Dia",
+    "NAMES": [
+      "dia"
+    ],
+    "DESCRIPTION": "At the start of its turn, the target loses HP equal to its Dia. Dia does not decay.",
+    "COLOR": "fff3b0"
+  }
+]

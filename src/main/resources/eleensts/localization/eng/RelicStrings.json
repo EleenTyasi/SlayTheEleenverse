@@ -1,0 +1,24 @@
+{
+  "eleensts:PlushmagicProgenitor": {
+    "NAME": "Plushmagic Progenitor",
+    "FLAVOR": "You. The one the foolish magical council called insane, had made her own class of magic just to prove a point. Your ambition will go punished. A strange structure, known as the spire...",
+    "DESCRIPTIONS": [
+      "Whenever you defeat an enemy, heal 2 HP. If it's a boss or elite enemy, instead gain 5 max HP."
+    ]
+  },
+  "eleensts:PlushmageConfidence": {
+    "NAME": "Plushmage's Confidence",
+    "FLAVOR": "How dare you?! You dare attack the council?!  '... I did. Because you're dead damn wrong.'",
+    "DESCRIPTIONS": [
+      "Replaces Plushmagic Progenitor.",
+      "Whenever you defeat an enemy, heal 4 HP. If it's a boss or elite enemy, instead gain 10 max HP."
+    ]
+  },
+  "eleensts:HealersNeedlegun": {
+    "NAME": "The Needlegun",
+    "FLAVOR": "A device composed of plastic and glass, perfect for flicking needles with. Sewing or medicinal.",
+    "DESCRIPTIONS": [
+      "Vorpal Needle and Vorpal Needle+ cost 0 [E]."
+    ]
+  }
+}

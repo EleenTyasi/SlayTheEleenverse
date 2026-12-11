@@ -1,0 +1,24 @@
+{
+  "${modID}:eleen": {
+    "NAMES": [
+      "The Plushcat",
+      "the Plushcat"
+    ],
+    "TEXT": [
+      "A mysterious feline mage stitched from fabric. Her fragile form allows her to ~manipulate~ the mana of this world with unnatural ease.",
+      " She strikes at the heart of the Spire with a full array of spells...!",
+      "Navigating an unlit street, you come across several hooded figures in the midst of a dark ritual. As you approach, they turn in eerie unison. The tallest bares fanged teeth and extends a long, pale hand toward you. NL ~\"Join~ ~us,~ ~soft~ ~one,~ ~and~ ~feel~ ~the~ ~warmth~ ~of~ ~the~ ~Spire.\"~"
+    ]
+  },
+  "${modID}:bonnie": {
+    "NAMES": [
+      "The Illusionary",
+      "the Illusionary"
+    ],
+    "TEXT": [
+      "A stout, hybrid creature that relies on tricks and force. She doesn't have much in the way of mana...",
+      " She unleashes a barrage of magic and fists upon the heart!",
+      "Navigating an unlit street, you come across several hooded figures in the midst of a dark ritual. As you approach, they turn in eerie unison. The tallest bares fanged teeth and extends a long, pale hand toward you. NL ~\"Join~ ~us,~ ~spiced~ ~one,~ ~and~ ~feel~ ~the~ ~warmth~ ~of~ ~the~ ~Spire.\"~"
+    ]
+  }
+}
