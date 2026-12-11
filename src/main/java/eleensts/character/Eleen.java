@@ -25,6 +25,7 @@ import com.megacrit.cardcrawl.relics.BurningBlood;
 import com.megacrit.cardcrawl.screens.CharSelectInfo;
 import eleensts.BasicMod;
 import eleensts.cards.eleen.EleenAdloquium;
+import eleensts.util.SimpleEnergyOrb;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
@@ -76,7 +77,7 @@ public class Eleen extends CustomPlayer {
         private static final String SMALL_ORB = characterPath("cardback/small_orb.png");
 
         //This is used to color *some* images, but NOT the actual cards. For that, edit the images in the cardback folder!
-        private static final Color cardColor = new Color(126f/255f, 63f/255f, 209f/255f, 1f);
+        private static final Color cardColor = new Color(215f/255f, 130f/255f, 210f/255f, 1f);
 
         //Methods that will be used in the main mod file
         public static void registerColor() {
@@ -126,7 +127,7 @@ public class Eleen extends CustomPlayer {
 
     public Eleen() {
         super(getNames()[0], Meta.ELEEN,
-                new CustomEnergyOrb(orbTextures, characterPath("energyorb/vfx.png"), layerSpeeds), //Energy Orb
+                SimpleEnergyOrb.forCharacter("eleen"), // Simple 2-sprite Energy Orb (full.png / empty.png)
                 // fym, animation? fuck that, just a normal character please
                 new AbstractAnimation() {
                     @Override

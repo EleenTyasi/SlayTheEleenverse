@@ -9,6 +9,7 @@ import com.megacrit.cardcrawl.dungeons.AbstractDungeon;
 import com.megacrit.cardcrawl.monsters.AbstractMonster;
 import eleensts.cards.CardUTIL;
 import eleensts.character.Eleen;
+import eleensts.util.EleenCardTags;
 
 public class VorpalNeedle extends CardUTIL {
     public static final String ID = makeID("VorpalNeedle");
@@ -23,6 +24,7 @@ public class VorpalNeedle extends CardUTIL {
         setDamage(BASE_DAMAGE, UPGRADE_BASE_DAMAGE);
         // Bonus damage per previous Vorpal Needle played this combat: 3 (+2 = 5)
         setMagic(3, 2);
+        this.tags.add(EleenCardTags.PHYSICAL);
     }
 
     @Override

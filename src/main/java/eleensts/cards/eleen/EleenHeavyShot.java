@@ -10,6 +10,7 @@ import com.megacrit.cardcrawl.dungeons.AbstractDungeon;
 import com.megacrit.cardcrawl.monsters.AbstractMonster;
 import eleensts.cards.CardUTIL;
 import eleensts.character.Eleen;
+import eleensts.util.EleenCardTags;
 import eleensts.powers.HawksEyePower;
 import eleensts.powers.SharpcastPower;
 
@@ -25,6 +26,7 @@ public class EleenHeavyShot extends CardUTIL {
 
         // magicNumber (Proc Chance): 20% base, +25% on upgrade (45%)
         setMagic(20, 25);
+        this.tags.add(EleenCardTags.PHYSICAL);
     }
 
     @Override

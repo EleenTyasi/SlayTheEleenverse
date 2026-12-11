@@ -16,7 +16,7 @@ public class EleenBurnOut extends CardUTIL {
 
     public EleenBurnOut() {
         // ID, Cost, Type, Rarity, Target, Color, Explicit Art
-        super(ID, 1, CardType.ATTACK, CardRarity.UNCOMMON, CardTarget.ENEMY, Eleen.Meta.CARD_COLOR);
+        super(ID, 1, CardType.ATTACK, CardRarity.UNCOMMON, CardTarget.ENEMY, Eleen.Meta.CARD_COLOR, "EleenBurnOut.png");
 
         setDamage(20, 8); // High damage: 20 base, +8 on upgrade (28)
         setMagic(5, -2);  // HP Cost: 5 base, -2 on upgrade (3)

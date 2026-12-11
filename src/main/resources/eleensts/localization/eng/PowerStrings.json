@@ -105,30 +105,46 @@
   "${modID}:EnfirePower": {
     "NAME": "Enfire",
     "DESCRIPTIONS": [
-      "Your #yStrikes deal #b",
-      " additional damage and grant #yAstral #yFire."
+      "Your Physical Attacks deal #b",
+      " additional damage and grant #yAstral #yFire. Replaces other En-spells."
     ]
   },
   "${modID}:EnblizzardPower": {
     "NAME": "Enblizzard",
     "DESCRIPTIONS": [
-      "Your #yStrikes deal #b",
+      "Your Physical Attacks deal #b",
       " additional damage and grant #b",
-      " #yBlock."
+      " #yBlock. #yFrost Orbs gain #b+",
+      " passive and evoke value. Replaces other En-spells."
     ]
   },
   "${modID}:EnwindPower": {
     "NAME": "Enwind",
     "DESCRIPTIONS": [
-      "Your #yStrikes deal #b",
-      " additional damage and apply #b1 #yWeak."
+      "Your Physical Attacks deal #b",
+      " additional damage and apply #b1 #yWeak. Replaces other En-spells."
     ]
   },
   "${modID}:EnthunderPower": {
     "NAME": "Enthunder",
     "DESCRIPTIONS": [
-      "Your #yStrikes deal #b",
-      " additional damage and apply #b1 #yVulnerable."
+      "Your Physical Attacks deal #b",
+      " additional damage and apply #b1 #yVulnerable. #yLightning Orbs gain #b+",
+      " passive and evoke value. Replaces other En-spells."
+    ]
+  },
+  "${modID}:PowerChargePower": {
+    "NAME": "Power Charge",
+    "DESCRIPTIONS": [
+      "Your next Physical Attack deals #b",
+      "x damage."
+    ]
+  },
+  "${modID}:MindChargePower": {
+    "NAME": "Mind Charge",
+    "DESCRIPTIONS": [
+      "Your next Magical Attack deals #b",
+      "x damage."
     ]
   }
 }

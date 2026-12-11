@@ -8,6 +8,7 @@ import com.megacrit.cardcrawl.characters.AbstractPlayer;
 import com.megacrit.cardcrawl.monsters.AbstractMonster;
 import eleensts.cards.AssistCard;
 import eleensts.character.Eleen;
+import eleensts.util.EleenCardTags;
 
 public class WatcherEmptyFist extends AssistCard {
     public static final String ID = makeID("WatcherEmptyFist");
@@ -17,6 +18,7 @@ public class WatcherEmptyFist extends AssistCard {
 
         // Damage: 9 (+5 = 14)
         setDamage(9, 5);
+        this.tags.add(EleenCardTags.PHYSICAL);
     }
 
     @Override

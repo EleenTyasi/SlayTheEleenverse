@@ -11,6 +11,8 @@ import com.megacrit.cardcrawl.localization.PowerStrings;
 import com.megacrit.cardcrawl.powers.AbstractPower;
 import com.megacrit.cardcrawl.powers.VulnerablePower;
 import eleensts.BasicMod;
+import eleensts.util.EleenCardTags;
+import eleensts.util.EnspellHelper;
 
 public class EnthunderPower extends AbstractPower implements CloneablePowerInterface {
     public static final String POWER_ID = BasicMod.makeID("EnthunderPower");
@@ -30,8 +32,25 @@ public class EnthunderPower extends AbstractPower implements CloneablePowerInter
     }
 
     @Override
+    public void onInitialApplication() {
+        EnspellHelper.removeOtherEnspells(this.owner, this.ID);
+        EnspellHelper.refreshPlayerOrbs();
+    }
+
+    @Override
+    public void stackPower(int stackAmount) {
+        super.stackPower(stackAmount);
+        EnspellHelper.refreshPlayerOrbs();
+    }
+
+    @Override
+    public void onRemove() {
+        EnspellHelper.refreshPlayerOrbs();
+    }
+
+    @Override
     public float atDamageGive(float damage, DamageInfo.DamageType type, AbstractCard card) {
-        if (card != null && card.hasTag(AbstractCard.CardTags.STRIKE) && type == DamageInfo.DamageType.NORMAL) {
+        if (EleenCardTags.isPhysicalAttack(card) && type == DamageInfo.DamageType.NORMAL) {
             return damage + this.amount;
         }
         return damage;
@@ -39,7 +58,7 @@ public class EnthunderPower extends AbstractPower implements CloneablePowerInter
 
     @Override
     public void onUseCard(AbstractCard card, UseCardAction action) {
-        if (card != null && card.hasTag(AbstractCard.CardTags.STRIKE) && action.target != null) {
+        if (EleenCardTags.isPhysicalAttack(card) && action.target != null) {
             this.flash();
             addToBot(new ApplyPowerAction(action.target, this.owner, new VulnerablePower(action.target, 1, false), 1));
         }
@@ -47,7 +66,7 @@ public class EnthunderPower extends AbstractPower implements CloneablePowerInter
 
     @Override
     public void updateDescription() {
-        this.description = DESCRIPTIONS[0] + this.amount + DESCRIPTIONS[1];
+        this.description = DESCRIPTIONS[0] + this.amount + DESCRIPTIONS[1] + this.amount + DESCRIPTIONS[2];
     }
 
     @Override

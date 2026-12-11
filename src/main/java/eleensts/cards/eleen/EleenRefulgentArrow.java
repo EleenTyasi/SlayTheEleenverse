@@ -10,6 +10,7 @@ import com.megacrit.cardcrawl.dungeons.AbstractDungeon;
 import com.megacrit.cardcrawl.monsters.AbstractMonster;
 import eleensts.cards.CardUTIL;
 import eleensts.character.Eleen;
+import eleensts.util.EleenCardTags;
 import eleensts.powers.HawksEyePower;
 
 public class EleenRefulgentArrow extends CardUTIL {
@@ -21,6 +22,7 @@ public class EleenRefulgentArrow extends CardUTIL {
 
         // Damage: 16 base, +4 on upgrade (20)
         setDamage(16, 4);
+        this.tags.add(EleenCardTags.PHYSICAL);
     }
 
     @Override

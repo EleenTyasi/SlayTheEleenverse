@@ -9,6 +9,7 @@ import com.megacrit.cardcrawl.dungeons.AbstractDungeon;
 import com.megacrit.cardcrawl.monsters.AbstractMonster;
 import eleensts.cards.CardUTIL;
 import eleensts.character.Eleen;
+import eleensts.util.EleenCardTags;
 
 public class Seamrip extends CardUTIL {
     public static final String ID = makeID("Seamrip");
@@ -23,6 +24,7 @@ public class Seamrip extends CardUTIL {
         // HPC (HP Cost): 5 base, -2 on upgrade (3)
         // Using a custom var allows !eleensts:HPC! to highlight and update in the JSON description
         setCustomVar("HPC", 5, -2);
+        this.tags.add(EleenCardTags.PHYSICAL);
     }
 
     @Override

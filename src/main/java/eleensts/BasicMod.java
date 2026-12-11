@@ -2,8 +2,11 @@ package eleensts;
 
 import basemod.AutoAdd;
 import basemod.BaseMod;
+import basemod.ModLabeledToggleButton;
+import basemod.ModPanel;
 import basemod.eventUtil.AddEventParams;
 import basemod.interfaces.*;
+import com.megacrit.cardcrawl.helpers.FontHelper;
 import eleensts.character.Eleen;
 import eleensts.events.MemoryFlinchEvent;
 import eleensts.events.TemporalSightingEvent;
@@ -16,6 +19,7 @@ import eleensts.util.GeneralUtils;
 import eleensts.util.KeywordInfo;
 import eleensts.util.Sounds;
 import eleensts.util.TextureLoader;
+import eleensts.util.UnlockManager;
 import com.badlogic.gdx.Files;
 import com.badlogic.gdx.Gdx;
 import com.badlogic.gdx.backends.lwjgl.LwjglFileHandle;
@@ -67,6 +71,7 @@ public class BasicMod implements
 
     //This will be called by ModTheSpire because of the @SpireInitializer annotation at the top of the class.
     public static void initialize() {
+        UnlockManager.load();
         new BasicMod();
 
         Eleen.Meta.registerColor();
@@ -86,7 +91,19 @@ public class BasicMod implements
 
         //If you want to set up a config panel, that will be done here.
         //You can find information about this on the BaseMod wiki page "Mod Config and Panel".
-        BaseMod.registerModBadge(badgeTexture, info.Name, GeneralUtils.arrToString(info.Authors), info.Description, null);
+        ModPanel settingsPanel = new ModPanel();
+        ModLabeledToggleButton unlockAllToggle = new ModLabeledToggleButton(
+                "Unlock all Eleenverse characters (bypass Act 1 unlock requirement)",
+                350.0f, 700.0f,
+                Settings.CREAM_COLOR, FontHelper.charDescFont,
+                UnlockManager.isUnlockAll(),
+                settingsPanel,
+                label -> {},
+                button -> UnlockManager.setUnlockAll(button.enabled)
+        );
+        settingsPanel.addUIElement(unlockAllToggle);
+
+        BaseMod.registerModBadge(badgeTexture, info.Name, GeneralUtils.arrToString(info.Authors), info.Description, settingsPanel);
 
         // Register Eleen-exclusive events
         BaseMod.addEvent(new AddEventParams.Builder(MemoryFlinchEvent.ID, MemoryFlinchEvent.class)
@@ -279,7 +296,10 @@ public class BasicMod implements
         return resourcesFolder + "/images/" + file;
     }
     public static String characterPath(String file) {
-        return resourcesFolder + "/images/character/" + file;
+        return characterPath("eleen", file);
+    }
+    public static String characterPath(String character, String file) {
+        return resourcesFolder + "/images/characters/" + character + "/" + file;
     }
     public static String powerPath(String file) {
         return resourcesFolder + "/images/powers/" + file;

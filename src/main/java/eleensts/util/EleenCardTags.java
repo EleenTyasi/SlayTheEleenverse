@@ -6,4 +6,22 @@ import com.megacrit.cardcrawl.cards.AbstractCard;
 public class EleenCardTags {
     @SpireEnum
     public static AbstractCard.CardTags ASSIST;
+
+    @SpireEnum
+    public static AbstractCard.CardTags PHYSICAL;
+
+    public static boolean isPhysicalAttack(AbstractCard card) {
+        if (card == null || card.type != AbstractCard.CardType.ATTACK) {
+            return false;
+        }
+        return card.hasTag(PHYSICAL)
+                || card.hasTag(AbstractCard.CardTags.STRIKE)
+                || "Shiv".equals(card.cardID);
+    }
+
+    public static boolean isMagicalAttack(AbstractCard card) {
+        return card != null
+                && card.type == AbstractCard.CardType.ATTACK
+                && !isPhysicalAttack(card);
+    }
 }

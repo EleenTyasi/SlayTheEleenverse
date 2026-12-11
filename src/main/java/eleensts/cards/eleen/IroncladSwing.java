@@ -9,6 +9,7 @@ import com.megacrit.cardcrawl.monsters.AbstractMonster;
 import com.megacrit.cardcrawl.powers.VulnerablePower;
 import eleensts.cards.AssistCard;
 import eleensts.character.Eleen;
+import eleensts.util.EleenCardTags;
 
 public class IroncladSwing extends AssistCard {
     public static final String ID = makeID("IroncladSwing");
@@ -23,6 +24,7 @@ public class IroncladSwing extends AssistCard {
 
         // Strike tag so it triggers Heavy Shot's guaranteed Hawk's Eye combo
         this.tags.add(CardTags.STRIKE);
+        this.tags.add(EleenCardTags.PHYSICAL);
     }
 
     @Override

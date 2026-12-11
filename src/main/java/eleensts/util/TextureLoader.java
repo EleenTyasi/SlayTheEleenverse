@@ -83,25 +83,36 @@ public class TextureLoader {
 
     public static String getCardTextureString(final String cardName, final AbstractCard.CardType cardType)
     {
-        String textureString = imagePath("cards/" + cardType.name().toLowerCase(Locale.ROOT) + "/" + cardName + ".png");
+        return getCardTextureString(null, cardName, cardType);
+    }
 
-        FileHandle h = Gdx.files.internal(textureString);
-        if (!h.exists())
-        {
-            switch (cardType) {
-                case ATTACK:
-                    textureString = imagePath("cards/attack/default.png");
-                    break;
-                case POWER:
-                    textureString = imagePath("cards/power/default.png");
-                    break;
-                default:
-                    textureString = imagePath("cards/skill/default.png");
-                    break;
+    public static String getCardTextureString(final String characterFolder, final String cardName, final AbstractCard.CardType cardType)
+    {
+        String typeFolder = cardType.name().toLowerCase(Locale.ROOT);
+
+        // 1. Check character-specific card art folder first (images/cards/<char>/<type>/<name>.png)
+        if (characterFolder != null && !characterFolder.isEmpty()) {
+            String charTexture = imagePath("cards/" + characterFolder + "/" + typeFolder + "/" + cardName + ".png");
+            if (Gdx.files.internal(charTexture).exists()) {
+                return charTexture;
             }
         }
 
-        return textureString;
+        // 2. Check shared card art folder (images/cards/<type>/<name>.png)
+        String textureString = imagePath("cards/" + typeFolder + "/" + cardName + ".png");
+        if (Gdx.files.internal(textureString).exists()) {
+            return textureString;
+        }
+
+        // 3. Fall back to shared default card art for that type
+        switch (cardType) {
+            case ATTACK:
+                return imagePath("cards/attack/default.png");
+            case POWER:
+                return imagePath("cards/power/default.png");
+            default:
+                return imagePath("cards/skill/default.png");
+        }
     }
 
     private static void loadTexture(final String textureString) throws GdxRuntimeException {

@@ -11,6 +11,8 @@ import com.megacrit.cardcrawl.localization.PowerStrings;
 import com.megacrit.cardcrawl.powers.AbstractPower;
 import com.megacrit.cardcrawl.powers.WeakPower;
 import eleensts.BasicMod;
+import eleensts.util.EleenCardTags;
+import eleensts.util.EnspellHelper;
 
 public class EnwindPower extends AbstractPower implements CloneablePowerInterface {
     public static final String POWER_ID = BasicMod.makeID("EnwindPower");
@@ -30,8 +32,13 @@ public class EnwindPower extends AbstractPower implements CloneablePowerInterfac
     }
 
     @Override
+    public void onInitialApplication() {
+        EnspellHelper.removeOtherEnspells(this.owner, this.ID);
+    }
+
+    @Override
     public float atDamageGive(float damage, DamageInfo.DamageType type, AbstractCard card) {
-        if (card != null && card.hasTag(AbstractCard.CardTags.STRIKE) && type == DamageInfo.DamageType.NORMAL) {
+        if (EleenCardTags.isPhysicalAttack(card) && type == DamageInfo.DamageType.NORMAL) {
             return damage + this.amount;
         }
         return damage;
@@ -39,7 +46,7 @@ public class EnwindPower extends AbstractPower implements CloneablePowerInterfac
 
     @Override
     public void onUseCard(AbstractCard card, UseCardAction action) {
-        if (card != null && card.hasTag(AbstractCard.CardTags.STRIKE) && action.target != null) {
+        if (EleenCardTags.isPhysicalAttack(card) && action.target != null) {
             this.flash();
             addToBot(new ApplyPowerAction(action.target, this.owner, new WeakPower(action.target, 1, false), 1));
         }

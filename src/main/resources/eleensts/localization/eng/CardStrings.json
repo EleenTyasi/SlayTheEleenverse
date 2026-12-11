@@ -319,19 +319,19 @@
   },
   "${modID}:Enfire": {
     "NAME": "Enfire",
-    "DESCRIPTION": "Your Strikes deal !M! additional damage and grant eleensts:Astral_Fire."
+    "DESCRIPTION": "Replaces other En-spells. NL Physical Attacks deal !M! additional damage and grant eleensts:Astral_Fire."
   },
   "${modID}:Enblizzard": {
     "NAME": "Enblizzard",
-    "DESCRIPTION": "Your Strikes deal !M! additional damage and grant !M! Block."
+    "DESCRIPTION": "Replaces other En-spells. NL Physical Attacks deal !M! additional damage and grant !M! Block. Boosts Frost Orbs by !M!."
   },
   "${modID}:Enwind": {
     "NAME": "Enwind",
-    "DESCRIPTION": "Your Strikes deal !M! additional damage and apply 1 Weak."
+    "DESCRIPTION": "Replaces other En-spells. NL Physical Attacks deal !M! additional damage and apply 1 Weak."
   },
   "${modID}:Enthunder": {
     "NAME": "Enthunder",
-    "DESCRIPTION": "Your Strikes deal !M! additional damage and apply 1 Vulnerable."
+    "DESCRIPTION": "Replaces other En-spells. NL Physical Attacks deal !M! additional damage and apply 1 Vulnerable. Boosts Lightning Orbs by !M!."
   },
   "${modID}:Garu": {
     "NAME": "Eleen Garu",
@@ -340,6 +340,16 @@
   "${modID}:Garudyne": {
     "NAME": "Eleen Garudyne",
     "DESCRIPTION": "Deal !D! damage for each Eleen Garu and Eleen Garu+ in your deck. Apply !M! Weak."
+  },
+  "${modID}:PowerCharge": {
+    "NAME": "Power Charge",
+    "DESCRIPTION": "As an additional cost, discard !eleensts:DISC! cards at random from your hand. Your next Physical Attack deals !M!x damage.",
+    "UPGRADE_DESCRIPTION": "As an additional cost, discard !eleensts:DISC! card at random from your hand. Your next Physical Attack deals !M!x damage."
+  },
+  "${modID}:MindCharge": {
+    "NAME": "Mind Charge",
+    "DESCRIPTION": "As an additional cost, discard !eleensts:DISC! cards at random from your hand. Your next Magical Attack deals !M!x damage.",
+    "UPGRADE_DESCRIPTION": "As an additional cost, discard !eleensts:DISC! card at random from your hand. Your next Magical Attack deals !M!x damage."
   }
 }
 

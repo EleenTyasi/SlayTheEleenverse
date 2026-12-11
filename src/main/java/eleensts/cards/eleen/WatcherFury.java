@@ -8,6 +8,7 @@ import com.megacrit.cardcrawl.characters.AbstractPlayer;
 import com.megacrit.cardcrawl.monsters.AbstractMonster;
 import eleensts.cards.AssistCard;
 import eleensts.character.Eleen;
+import eleensts.util.EleenCardTags;
 
 public class WatcherFury extends AssistCard {
     public static final String ID = makeID("WatcherFury");
@@ -19,6 +20,7 @@ public class WatcherFury extends AssistCard {
         setDamage(3);
         // Hits: 3 (+1 = 4)
         setMagic(3, 1);
+        this.tags.add(EleenCardTags.PHYSICAL);
     }
 
     @Override

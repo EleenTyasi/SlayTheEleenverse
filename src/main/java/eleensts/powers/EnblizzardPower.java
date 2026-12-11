@@ -10,6 +10,8 @@ import com.megacrit.cardcrawl.core.CardCrawlGame;
 import com.megacrit.cardcrawl.localization.PowerStrings;
 import com.megacrit.cardcrawl.powers.AbstractPower;
 import eleensts.BasicMod;
+import eleensts.util.EleenCardTags;
+import eleensts.util.EnspellHelper;
 
 public class EnblizzardPower extends AbstractPower implements CloneablePowerInterface {
     public static final String POWER_ID = BasicMod.makeID("EnblizzardPower");
@@ -29,8 +31,25 @@ public class EnblizzardPower extends AbstractPower implements CloneablePowerInte
     }
 
     @Override
+    public void onInitialApplication() {
+        EnspellHelper.removeOtherEnspells(this.owner, this.ID);
+        EnspellHelper.refreshPlayerOrbs();
+    }
+
+    @Override
+    public void stackPower(int stackAmount) {
+        super.stackPower(stackAmount);
+        EnspellHelper.refreshPlayerOrbs();
+    }
+
+    @Override
+    public void onRemove() {
+        EnspellHelper.refreshPlayerOrbs();
+    }
+
+    @Override
     public float atDamageGive(float damage, DamageInfo.DamageType type, AbstractCard card) {
-        if (card != null && card.hasTag(AbstractCard.CardTags.STRIKE) && type == DamageInfo.DamageType.NORMAL) {
+        if (EleenCardTags.isPhysicalAttack(card) && type == DamageInfo.DamageType.NORMAL) {
             return damage + this.amount;
         }
         return damage;
@@ -38,7 +57,7 @@ public class EnblizzardPower extends AbstractPower implements CloneablePowerInte
 
     @Override
     public void onUseCard(AbstractCard card, UseCardAction action) {
-        if (card != null && card.hasTag(AbstractCard.CardTags.STRIKE)) {
+        if (EleenCardTags.isPhysicalAttack(card)) {
             this.flash();
             addToBot(new GainBlockAction(this.owner, this.owner, this.amount));
         }
@@ -46,7 +65,7 @@ public class EnblizzardPower extends AbstractPower implements CloneablePowerInte
 
     @Override
     public void updateDescription() {
-        this.description = DESCRIPTIONS[0] + this.amount + DESCRIPTIONS[1] + this.amount + DESCRIPTIONS[2];
+        this.description = DESCRIPTIONS[0] + this.amount + DESCRIPTIONS[1] + this.amount + DESCRIPTIONS[2] + this.amount + DESCRIPTIONS[3];
     }
 
     @Override

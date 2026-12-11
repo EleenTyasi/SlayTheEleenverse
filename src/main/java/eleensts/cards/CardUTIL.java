@@ -11,6 +11,7 @@ import com.megacrit.cardcrawl.core.Settings;
 import com.megacrit.cardcrawl.localization.CardStrings;
 import com.megacrit.cardcrawl.monsters.AbstractMonster;
 import eleensts.BasicMod;
+import eleensts.character.Eleen;
 import eleensts.util.TriFunction;
 
 import java.util.HashMap;
@@ -51,7 +52,7 @@ public abstract class CardUTIL extends CustomCard {
     }
 
     public CardUTIL(String ID, int cost, CardType type, CardRarity rarity, CardTarget target, CardColor color, String explicitArt) {
-        super(ID, getName(ID), getArtPath(ID, explicitArt, type), cost, getInitialDescription(ID), type, color, rarity, target);
+        super(ID, getName(ID), getArtPath(ID, explicitArt, type, color), cost, getInitialDescription(ID), type, color, rarity, target);
 
         this.cardStrings = CardCrawlGame.languagePack.getCardStrings(ID);
         this.originalName = cardStrings.NAME;
@@ -69,26 +70,31 @@ public abstract class CardUTIL extends CustomCard {
     }
 
     /**
-     * Resolve the art path.
-     * Logic is simplified to trust the TextureLoader and provide a safe fallback.
+     * Resolve the art path, checking the character's dedicated card art folder first
+     * before falling back to shared art or the default placeholder.
      */
-    private static String getArtPath(String ID, String explicitArt, CardType type) {
-        // Use explicit name if provided (stripping .png for consistency),
-        // otherwise use the ID without the mod prefix.
+    private static String getArtPath(String ID, String explicitArt, CardType type, CardColor color) {
         String fileName = (explicitArt != null && !explicitArt.isEmpty())
                 ? explicitArt.replace(".png", "")
                 : removePrefix(ID);
 
-        // Resolve the internal path string using your TextureLoader
-        String path = getCardTextureString(fileName, type);
+        String characterFolder = resolveCharacterFolder(color);
+        String path = getCardTextureString(characterFolder, fileName, type);
 
-        // Verify file exists via LibGDX; if it fails, return the default texture to prevent a crash
         if (Gdx.files.internal(path).exists()) {
             return path;
         }
 
         BasicMod.logger.warn("Card art not found at: " + path + ". Defaulting to placeholder.");
         return getCardTextureString("default", type);
+    }
+
+    private static String resolveCharacterFolder(CardColor color) {
+        if (color == Eleen.Meta.CARD_COLOR) {
+            return "eleen";
+        }
+        // Add Bonnie, Ricky, Melba here as their characters are created
+        return null;
     }
 
     // --- Utility Setters ---

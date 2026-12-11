@@ -7,6 +7,7 @@ import com.megacrit.cardcrawl.characters.AbstractPlayer;
 import com.megacrit.cardcrawl.monsters.AbstractMonster;
 import eleensts.cards.CardUTIL;
 import eleensts.character.Eleen;
+import eleensts.util.EleenCardTags;
 
 public class StrikeEleen extends CardUTIL {
     public static final String ID = makeID("StrikeEleen");
@@ -21,6 +22,7 @@ public class StrikeEleen extends CardUTIL {
         // Standard tags for Strike-related relics and effects
         this.tags.add(CardTags.STARTER_STRIKE);
         this.tags.add(CardTags.STRIKE);
+        this.tags.add(EleenCardTags.PHYSICAL);
     }
 
     @Override

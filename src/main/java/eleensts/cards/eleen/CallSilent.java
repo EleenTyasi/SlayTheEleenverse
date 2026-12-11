@@ -10,6 +10,7 @@ import com.megacrit.cardcrawl.powers.PoisonPower;
 import com.megacrit.cardcrawl.powers.WeakPower;
 import eleensts.cards.AssistCard;
 import eleensts.character.Eleen;
+import eleensts.util.EleenCardTags;
 
 public class CallSilent extends AssistCard {
     public static final String ID = makeID("CallSilent");
@@ -23,6 +24,7 @@ public class CallSilent extends AssistCard {
         setMagic(2, 1);
         // Weak: 1 (+1 = 2)
         setCustomVar("W", 1, 1);
+        this.tags.add(EleenCardTags.PHYSICAL);
     }
 
     @Override

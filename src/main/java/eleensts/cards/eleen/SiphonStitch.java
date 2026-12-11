@@ -10,6 +10,7 @@ import com.megacrit.cardcrawl.characters.AbstractPlayer;
 import com.megacrit.cardcrawl.monsters.AbstractMonster;
 import eleensts.cards.CardUTIL;
 import eleensts.character.Eleen;
+import eleensts.util.EleenCardTags;
 
 public class SiphonStitch extends CardUTIL {
     public static final String ID = makeID("SiphonStitch");
@@ -21,6 +22,7 @@ public class SiphonStitch extends CardUTIL {
         setDamage(8, 3);
         // Heal if lost HP this turn: 4 (+2 = 6)
         setMagic(4, 2);
+        this.tags.add(EleenCardTags.PHYSICAL);
     }
 
     @Override

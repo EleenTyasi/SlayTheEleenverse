@@ -10,6 +10,7 @@ import com.megacrit.cardcrawl.dungeons.AbstractDungeon;
 import com.megacrit.cardcrawl.monsters.AbstractMonster;
 import eleensts.cards.CardUTIL;
 import eleensts.character.Eleen;
+import eleensts.util.EleenCardTags;
 import eleensts.powers.HawksEyePower;
 import eleensts.powers.SharpcastPower;
 
@@ -24,6 +25,7 @@ public class DoubleTap extends CardUTIL {
         setDamage(9, 3);
         // Hawk's Eye proc chance: 25% base, +20% on upgrade (45%)
         setMagic(25, 20);
+        this.tags.add(EleenCardTags.PHYSICAL);
     }
 
     @Override

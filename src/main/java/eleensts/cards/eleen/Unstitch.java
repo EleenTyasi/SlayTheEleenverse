@@ -8,6 +8,7 @@ import com.megacrit.cardcrawl.dungeons.AbstractDungeon;
 import com.megacrit.cardcrawl.monsters.AbstractMonster;
 import eleensts.cards.CardUTIL;
 import eleensts.character.Eleen;
+import eleensts.util.EleenCardTags;
 
 public class Unstitch extends CardUTIL {
     public static final String ID = makeID("Unstitch");
@@ -21,6 +22,7 @@ public class Unstitch extends CardUTIL {
 
         // Splash Damage (magicNumber): 2 base, +2 on upgrade (4)
         setMagic(2, 2);
+        this.tags.add(EleenCardTags.PHYSICAL);
     }
 
     @Override
