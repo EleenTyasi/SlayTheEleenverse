@@ -1,23 +1,22 @@
-# Basic Mod
+# Eleen's Slay The Eleenverse Mod.
 
-This is an empty Slay the Spire mod + a modding tutorial.
-
-This tutorial will help with setup and the basics of Slay the Spire modding, but it will not teach you Java. If you know nothing of Java or programming in general, you are strongly recommended to look up a free online course and do at least some of it. It is possible to do modding with almost no proper knowledge, but it will make things much more difficult.
-
+This mod stars the main characters of my own setting, with a few things as a work in progress. 
 ---
+Characters - 4 Planned - 1 Nearly Finished - 3 Not Started
 
-## Check the wiki to get started:
-
-https://github.com/Alchyr/BasicMod/wiki
-
----
-
-## Know what you're doing?
-
-You can still use this mod as a base, or you could use another template like https://github.com/DarkVexon/ProTemplate
-
-You can find more options in the pins of the #modding-technical channel in the Slay the Spire discord server.
-
+### Eleen
+    - First Character being worked on, since it's myself. This is the version of her from this character's past that had managed to murk one of the
+    magical council members in my setting, and as pennance, she's tasked with bringing the end of the spire.
+    - Blood Magic, Assists, and Combo Cards. Great first start character!
+### Bonnie - Beat Act 1 with Eleen.
+    - Hybrid species, likes a bit of a rough-time, will be mostly melee and illusions, so expect a lot of dodge.
+    - Fire and Earth based magic, defensive abilities. Utilizes Combos.
+### Ricky - Beat Act 1 with Bonnie.
+    - Twintailed Kitsune with paintbrush tails.
+    - Light and Dark aspected magic, Painted Debuff, and utilizes Combos.
+### Melba - Beat Act 1 with Ricky
+    - Serve rowdy spire enemies some serious spirits! She's a tavernkeep Slimeclops. 
+    - Inebriate foes, absorb strength, and utilize combos. 
 ---
 
 ### Some HD Slay the Spire art assets (courtesy of Gremious, creator of DefaultMod):
