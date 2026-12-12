@@ -146,5 +146,244 @@
       "Your next Magical Attack deals #b",
       "x damage."
     ]
+  },
+  "${modID}:DodgeChancePower": {
+    "NAME": "Dodge Chance",
+    "DESCRIPTIONS": [
+      "#b",
+      "% chance (max #b",
+      "%) to completely dodge an incoming Attack. Halved on a successful dodge."
+    ]
+  },
+  "${modID}:RepelPower": {
+    "NAME": "Repel",
+    "DESCRIPTIONS": [
+      "The next Attack that hits you this round deals half damage, sending the other half back to the attacker.",
+      "The next #b",
+      " Attacks that hit you this round deal half damage, sending the other half back to the attacker."
+    ]
+  },
+  "${modID}:BurnPower": {
+    "NAME": "Burn",
+    "DESCRIPTIONS": [
+      "Deals #b25% less Attack damage (like Weak) and loses #b",
+      " HP at the start of its turn, then decays by 1."
+    ]
+  },
+  "${modID}:RaspPower": {
+    "NAME": "Rasp",
+    "DESCRIPTIONS": [
+      "Takes #b50% more Attack damage (like Vulnerable) and loses #b",
+      " HP at the start of its turn, then decays by 1."
+    ]
+  },
+  "${modID}:BlinkPower": {
+    "NAME": "Blink",
+    "DESCRIPTIONS": [
+      "Nullifies the next Attack hit you would take.",
+      "Nullifies the next #b",
+      " Attack hits you would take."
+    ]
+  },
+  "${modID}:MirageCounterPower": {
+    "NAME": "Mirage Counter",
+    "DESCRIPTIONS": [
+      "Whenever you Dodge or #yBlink an Attack, deal #b",
+      " damage to the attacker."
+    ]
+  },
+  "${modID}:EarthResonancePower": {
+    "NAME": "Earth Resonance",
+    "DESCRIPTIONS": [
+      "Your next Earth spell deals #b+",
+      " additional damage."
+    ]
+  },
+  "${modID}:HeatHazePower": {
+    "NAME": "Heat Haze",
+    "DESCRIPTIONS": [
+      "Whenever you inflict #yBurn, gain #b",
+      "% #yDodge #yChance."
+    ]
+  },
+  "${modID}:DustVeilPower": {
+    "NAME": "Dust Veil",
+    "DESCRIPTIONS": [
+      "At the start of your turn, gain #b",
+      " #yRepel."
+    ]
+  },
+  "${modID}:MagmaKnucklesPower": {
+    "NAME": "Magma Knuckles",
+    "DESCRIPTIONS": [
+      "Your Physical Attacks inflict #b",
+      " #yBurn and #b",
+      " #yRasp."
+    ]
+  },
+  "${modID}:AfterimageStepPower": {
+    "NAME": "Afterimage Step",
+    "DESCRIPTIONS": [
+      "Whenever you play a 0-cost card, gain #b",
+      "% #yDodge #yChance."
+    ]
+  },
+  "${modID}:EarthenFocusPower": {
+    "NAME": "Earthen Focus",
+    "DESCRIPTIONS": [
+      "Whenever you play a Physical Attack, gain #b",
+      " #yEarth #yResonance."
+    ]
+  },
+  "${modID}:ShredderFangPower": {
+    "NAME": "Shredder Fang",
+    "DESCRIPTIONS": [
+      "Whenever you play a 0-cost card, deal #b",
+      " damage to ALL enemies."
+    ]
+  },
+  "${modID}:RefractorPower": {
+    "NAME": "Refractor",
+    "DESCRIPTIONS": [
+      "Whenever you deal Attack damage to an enemy, apply all debuffs currently on you to that enemy."
+    ]
+  },
+  "${modID}:ComboStatePower": {
+    "NAME": "Combo Chain",
+    "DESCRIPTIONS": [
+      "At #yCombo #b1. Play any #yCombo #y2 card next to trigger its bonus and advance to Step 2. Playing any other card drops the combo.",
+      "At #yCombo #b2. Play any #yCombo #y3 Finisher next to trigger its bonus. Playing any other card drops the combo."
+    ]
+  },
+  "${modID}:StanceDancerPower": {
+    "NAME": "Stance Dancer",
+    "DESCRIPTIONS": [
+      "Whenever you trigger a #yCombo #y2 or #yCombo #y3 bonus, deal #b",
+      " damage to a random enemy."
+    ]
+  },
+  "${modID}:FlowStatePower": {
+    "NAME": "Flow State",
+    "DESCRIPTIONS": [
+      "Whenever you complete a #yCombo #y3 Finisher, gain #b",
+      " Energy, draw #b",
+      " card(s), and gain #b",
+      "% #yDodge #yChance."
+    ]
+  },
+  "eleensts:BlackPaintPower": {
+    "NAME": "Black Paint",
+    "DESCRIPTIONS": [
+      "Takes #b50% more damage from #yLight Attacks. Every #b3 stacks triggers #yCadmium (#b6 Poison). Progress: #b",
+      "/3."
+    ]
+  },
+  "eleensts:WhitePaintPower": {
+    "NAME": "White Paint",
+    "DESCRIPTIONS": [
+      "Takes #b50% more damage from #yDark Attacks. Every #b3 stacks triggers #yCadmium (#b2 #yCrumble). Progress: #b",
+      "/3."
+    ]
+  },
+  "eleensts:WhitePaintStancePower": {
+    "NAME": "White Paint Stance",
+    "DESCRIPTIONS": [
+      "Enables #yHoly spells. Gain #b+",
+      " #yBlock from cards and #b+",
+      " damage on #yLight Attacks."
+    ]
+  },
+  "eleensts:BlackPaintStancePower": {
+    "NAME": "Black Paint Stance",
+    "DESCRIPTIONS": [
+      "Enables #yDark spells. #yDark and #yPhysical Attacks deal #b+",
+      " additional damage."
+    ]
+  },
+  "eleensts:BerserkPower": {
+    "NAME": "Berserk",
+    "DESCRIPTIONS": [
+      "Deal #b50% more Attack damage and take #b50% more Attack damage for #b",
+      " turn(s)."
+    ]
+  },
+  "eleensts:CrumblePower": {
+    "NAME": "Crumble",
+    "DESCRIPTIONS": [
+      "Maximum #yBlock is reduced to #b1 for #b",
+      " turn(s)."
+    ]
+  },
+  "eleensts:PaintArmorPower": {
+    "NAME": "Paint Armor",
+    "DESCRIPTIONS": [
+      "At the end of your turn and when attacked while you have #yBlock, apply #b",
+      " #yWhite #yPaint if your Block is Odd, or #yBlack #yPaint if Even."
+    ]
+  },
+  "eleensts:ChiaroscuroPower": {
+    "NAME": "Chiaroscuro",
+    "DESCRIPTIONS": [
+      "Whenever you flip an enemy's Paint color, deal #b",
+      " damage to them."
+    ]
+  },
+  "eleensts:CadmiumOverdrivePower": {
+    "NAME": "Cadmium Overdrive",
+    "DESCRIPTIONS": [
+      "#yCadmium triggers apply #b+",
+      " additional Poison (Dark) or #b+",
+      " additional turn(s) of #yCrumble (Light)."
+    ]
+  },
+  "eleensts:ParityEnginePower": {
+    "NAME": "Parity Engine",
+    "DESCRIPTIONS": [
+      "At the end of your turn, if your Block is Odd, draw #b",
+      " extra card(s) next turn; if Even (>0), gain #b",
+      " [E] next turn."
+    ]
+  },
+  "eleensts:InkWellPower": {
+    "NAME": "Ink Well",
+    "DESCRIPTIONS": [
+      "At the start of your turn, draw #b",
+      " additional card(s)."
+    ]
+  },
+  "eleensts:CodexEchoPower": {
+    "NAME": "Codex Echo",
+    "DESCRIPTIONS": [
+      "The first #b",
+      " #yLight or #yDark Attack(s) you play each turn are played twice."
+    ]
+  },
+  "eleensts:SpellCopyPower": {
+    "NAME": "Spell Copy",
+    "DESCRIPTIONS": [
+      "Your next #b",
+      " #yLight or #yDark Attack(s) this turn are played twice."
+    ]
+  },
+  "eleensts:BloodstainedCanvasPower": {
+    "NAME": "Bloodstained Canvas",
+    "DESCRIPTIONS": [
+      "While #yBerserk is active, gain #b",
+      " #yBlock whenever you play an Attack."
+    ]
+  },
+  "eleensts:UnbridledFuryPower": {
+    "NAME": "Unbridled Fury",
+    "DESCRIPTIONS": [
+      "At the start of your turn, if #yBerserk is active, gain #b",
+      " #yStrength."
+    ]
+  },
+  "eleensts:RadiantNextLightPower": {
+    "NAME": "Radiant Charge",
+    "DESCRIPTIONS": [
+      "Your next #yLight Attack deals #b+",
+      " additional damage."
+    ]
   }
 }

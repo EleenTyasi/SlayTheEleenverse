@@ -6,7 +6,7 @@
   },
   "${modID}:StrikeEleen": {
     "NAME": "Strike",
-    "DESCRIPTION": "Deal !D! damage." ,
+    "DESCRIPTION": "Deal !D! damage.",
     "UPGRADE_DESCRIPTION": "Deal !D! damage."
   },
   "${modID}:DefendEleen": {
@@ -39,10 +39,10 @@
     "DESCRIPTION": "Gain 3 Artifact. Pay 5 HP.",
     "UPGRADE_DESCRIPTION": "Gain 4 Artifact. Pay 4 HP."
   },
-  "${modID}:Unstitch":{
-  "NAME": "Unstitch",
-  "DESCRIPTION": "Deal !D! to one enemy, ignoring Block. Other enemies take 2 damage.",
-  "UPGRADE_DESCRIPTION": "Deal !D! to one enemy, ignoring block. Other enemies take 4 damage."
+  "${modID}:Unstitch": {
+    "NAME": "Unstitch",
+    "DESCRIPTION": "Deal !D! to one enemy, ignoring Block. Other enemies take 2 damage.",
+    "UPGRADE_DESCRIPTION": "Deal !D! to one enemy, ignoring block. Other enemies take 4 damage."
   },
   "${modID}:Seamrip": {
     "NAME": "Seamrip",
@@ -117,25 +117,25 @@
       "I need Hawk's Eye."
     ]
   },
-  "${modID}:TBlackNight":{
-  "NAME": "Blackest Night",
+  "${modID}:TBlackNight": {
+    "NAME": "Blackest Night",
     "DESCRIPTION": "Gain Block equal to 25% of your maximum HP. It doesn't expire for 3 turns.",
     "UPGRADE_DESCRIPTION": "Gain Block equal to 30% of your maximum HP. It doesn't expire for 5 turns."
-},
+  },
   "${modID}:FireII": {
     "NAME": "Fire II",
-      "DESCRIPTION": "Deal !D! to all enemies. Gain eleensts:Astral_Fire.",
-      "UPGRADE_DESCRIPTION": "Deal !D! to all enemies. Gain eleensts:Astral_Fire."
+    "DESCRIPTION": "Deal !D! to all enemies. Gain eleensts:Astral_Fire.",
+    "UPGRADE_DESCRIPTION": "Deal !D! to all enemies. Gain eleensts:Astral_Fire."
   },
   "${modID}:FireIV": {
     "NAME": "Fire IV",
-      "DESCRIPTION": "Deal !D! to one enemy. Removes and requires eleensts:Astral_Fire.",
-      "UPGRADE_DESCRIPTION": "Deal !D! to one enemy. Removes and requires eleensts:Astral_Fire.",
-      "EXTENDED_DESCRIPTION": [
-        "I can't cast that yet. I don't have Astral Fire."
-      ]
+    "DESCRIPTION": "Deal !D! to one enemy. Removes and requires eleensts:Astral_Fire.",
+    "UPGRADE_DESCRIPTION": "Deal !D! to one enemy. Removes and requires eleensts:Astral_Fire.",
+    "EXTENDED_DESCRIPTION": [
+      "I can't cast that yet. I don't have Astral Fire."
+    ]
   },
-  "${modID}:Conversion":{
+  "${modID}:Conversion": {
     "NAME": "Conversion",
     "DESCRIPTION": "Pay 25% of your HP. Gain [E] [E] [E].",
     "UPGRADE_DESCRIPTION": "Pay 15% of your HP. Gain [E] [E] [E].",
@@ -350,6 +350,603 @@
     "NAME": "Mind Charge",
     "DESCRIPTION": "As an additional cost, discard !eleensts:DISC! cards at random from your hand. Your next Magical Attack deals !M!x damage.",
     "UPGRADE_DESCRIPTION": "As an additional cost, discard !eleensts:DISC! card at random from your hand. Your next Magical Attack deals !M!x damage."
+  },
+  "${modID}:StrikeBonnie": {
+    "NAME": "Strike",
+    "DESCRIPTION": "Deal !D! damage."
+  },
+  "${modID}:DefendBonnie": {
+    "NAME": "Repel",
+    "DESCRIPTION": "Gain !M! eleensts:Repel."
+  },
+  "${modID}:StrikeRicky": {
+    "NAME": "Strike",
+    "DESCRIPTION": "Deal !D! damage."
+  },
+  "${modID}:DefendRicky": {
+    "NAME": "Defend",
+    "DESCRIPTION": "Gain !B! Block."
+  },
+  "${modID}:StrikeMelba": {
+    "NAME": "Strike",
+    "DESCRIPTION": "Deal !D! damage."
+  },
+  "${modID}:DefendMelba": {
+    "NAME": "Defend",
+    "DESCRIPTION": "Gain !B! Block."
+  },
+  "${modID}:BonnieStone": {
+    "NAME": "Stone",
+    "DESCRIPTION": "Deal !D! magic damage."
+  },
+  "${modID}:BonnieStoneII": {
+    "NAME": "Stone II",
+    "DESCRIPTION": "Deal !D! magic damage."
+  },
+  "${modID}:BonnieStonega": {
+    "NAME": "Stonega",
+    "DESCRIPTION": "Deal !D! magic damage to ALL enemies."
+  },
+  "${modID}:BonnieFire": {
+    "NAME": "Fire",
+    "DESCRIPTION": "Deal !D! magic damage. Gain eleensts:Astral_Fire."
+  },
+  "${modID}:BonnieFireII": {
+    "NAME": "Fire II",
+    "DESCRIPTION": "Deal !D! magic damage to ALL enemies. Gain eleensts:Astral_Fire."
+  },
+  "${modID}:BonnieFireIV": {
+    "NAME": "Fire IV",
+    "DESCRIPTION": "Deal !D! magic damage. Removes and requires eleensts:Astral_Fire.",
+    "EXTENDED_DESCRIPTION": [
+      "I can't cast that yet. I don't have Astral Fire."
+    ]
+  },
+  "${modID}:BonnieBlaze": {
+    "NAME": "Blaze",
+    "DESCRIPTION": "Inflict !M! eleensts:Burn."
+  },
+  "${modID}:BonnieInferno": {
+    "NAME": "Inferno",
+    "DESCRIPTION": "Inflict !M! eleensts:Burn to ALL enemies."
+  },
+  "${modID}:BonnieIncinerate": {
+    "NAME": "Incinerate",
+    "DESCRIPTION": "Deal !D! magic damage. Inflict !M! eleensts:Burn."
+  },
+  "${modID}:BonnieRasp": {
+    "NAME": "Rasp",
+    "DESCRIPTION": "Inflict !M! eleensts:Rasp."
+  },
+  "${modID}:BonnieChoke": {
+    "NAME": "Choke",
+    "DESCRIPTION": "Deal !D! magic damage. Inflict !M! eleensts:Rasp."
+  },
+  "${modID}:BonnieCalcify": {
+    "NAME": "Calcify",
+    "DESCRIPTION": "Inflict !M! eleensts:Rasp to ALL enemies."
+  },
+  "${modID}:FlamePalm": {
+    "NAME": "Flame Palm",
+    "DESCRIPTION": "Deal !D! damage. Gain eleensts:Astral_Fire."
+  },
+  "${modID}:StoneFist": {
+    "NAME": "Stone Fist",
+    "DESCRIPTION": "Deal !D! damage. Your next Earth spell deals !M! additional damage."
+  },
+  "${modID}:CinderJab": {
+    "NAME": "Cinder Jab",
+    "DESCRIPTION": "Deal !D! damage. Inflict !M! eleensts:Burn."
+  },
+  "${modID}:TremorSlam": {
+    "NAME": "Tremor Slam",
+    "DESCRIPTION": "Deal !D! damage. Trigger eleensts:Burn and eleensts:Rasp on the enemy once."
+  },
+  "${modID}:FeintKick": {
+    "NAME": "Feint Kick",
+    "DESCRIPTION": "Deal !D! damage. Gain !M!% eleensts:Dodge_Chance. Draw 1 card."
+  },
+  "${modID}:BonnieBlink": {
+    "NAME": "Blink",
+    "DESCRIPTION": "Exhaust. NL Gain !M! eleensts:Blink."
+  },
+  "${modID}:MirrorImage": {
+    "NAME": "Mirror Image",
+    "DESCRIPTION": "Gain !M! eleensts:Blink."
+  },
+  "${modID}:MirageCounter": {
+    "NAME": "Mirage Counter",
+    "DESCRIPTION": "Whenever you Dodge or eleensts:Blink an Attack, deal !M! damage to the attacker."
+  },
+  "${modID}:HeatHaze": {
+    "NAME": "Heat Haze",
+    "DESCRIPTION": "Whenever you inflict eleensts:Burn, gain !M!% eleensts:Dodge_Chance."
+  },
+  "${modID}:DustVeil": {
+    "NAME": "Dust Veil",
+    "DESCRIPTION": "At the start of your turn, gain !M! eleensts:Repel.",
+    "UPGRADE_DESCRIPTION": "Innate. NL At the start of your turn, gain !M! eleensts:Repel."
+  },
+  "${modID}:MagmaKnuckles": {
+    "NAME": "Magma Knuckles",
+    "DESCRIPTION": "Your Physical Attacks inflict !M! eleensts:Burn and !M! eleensts:Rasp."
+  },
+  "${modID}:AfterimageStep": {
+    "NAME": "Afterimage Step",
+    "DESCRIPTION": "Whenever you play a 0-cost card, gain !M!% eleensts:Dodge_Chance."
+  },
+  "${modID}:EarthenFocus": {
+    "NAME": "Earthen Focus",
+    "DESCRIPTION": "Whenever you play a Physical Attack, your next Earth spell deals !M! additional damage."
+  },
+  "${modID}:IronGuard": {
+    "NAME": "Iron Guard",
+    "DESCRIPTION": "Gain !M! eleensts:Repel and !eleensts:DC!% eleensts:Dodge_Chance."
+  },
+  "${modID}:BonnieSecondWind": {
+    "NAME": "Second Wind",
+    "DESCRIPTION": "Exhaust. NL Gain [E] [E] .",
+    "UPGRADE_DESCRIPTION": "Exhaust. NL Gain [E] [E] . Draw 1 card."
+  },
+  "${modID}:MirageFeint": {
+    "NAME": "Mirage Feint",
+    "DESCRIPTION": "Draw !M! cards. Gain 1 eleensts:Blink."
+  },
+  "${modID}:Phantasm": {
+    "NAME": "Phantasm",
+    "DESCRIPTION": "Exhaust. NL Double your eleensts:Dodge_Chance. Gain !M! eleensts:Repel."
+  },
+  "${modID}:ShatterPalm": {
+    "NAME": "Shatter Palm",
+    "DESCRIPTION": "Deal !D! damage. If the enemy has eleensts:Rasp, gain [E] ."
+  },
+  "${modID}:EmberUppercut": {
+    "NAME": "Ember Uppercut",
+    "DESCRIPTION": "Deal !D! damage. Deals !M! additional damage if the enemy has eleensts:Burn."
+  },
+  "${modID}:FlareKick": {
+    "NAME": "Flare Kick",
+    "DESCRIPTION": "Deal !D! damage. If you have eleensts:Astral_Fire, gain [E] and draw 1 card."
+  },
+  "${modID}:BonnieQuake": {
+    "NAME": "Quake",
+    "DESCRIPTION": "Deal !D! magic damage and inflict !M! eleensts:Rasp to ALL enemies."
+  },
+  "${modID}:MeteorFist": {
+    "NAME": "Meteor Fist",
+    "DESCRIPTION": "Deal !D! damage twice. Gain eleensts:Astral_Fire and !M! Earth Resonance."
+  },
+  "${modID}:CrystalShards": {
+    "NAME": "Crystal Shards",
+    "DESCRIPTION": "Deal !D! damage to a random enemy !M! times."
+  },
+  "${modID}:TailPrism": {
+    "NAME": "Tail Prism",
+    "DESCRIPTION": "Deal !D! damage. Gain !M! eleensts:Repel and !M! eleensts:Blink."
+  },
+  "${modID}:AmberBurst": {
+    "NAME": "Amber Burst",
+    "DESCRIPTION": "Deal !D! damage to ALL enemies. Deals !M! additional damage if you have eleensts:Repel or eleensts:Blink."
+  },
+  "${modID}:CrystalLance": {
+    "NAME": "Crystal Lance",
+    "DESCRIPTION": "Deal !D! damage, ignoring Block. Inflict !M! eleensts:Rasp."
+  },
+  "${modID}:PrismaticShatter": {
+    "NAME": "Prismatic Shatter",
+    "DESCRIPTION": "Deal !D! damage to ALL enemies. Deals !M! additional damage for every 10% eleensts:Dodge_Chance you have."
+  },
+  "${modID}:ShredderFang": {
+    "NAME": "Shredder Fang",
+    "DESCRIPTION": "Whenever you play a 0-cost card, deal !M! damage to ALL enemies."
+  },
+  "${modID}:ArmorCrush": {
+    "NAME": "Armor Crush",
+    "DESCRIPTION": "Exhaust. NL Discard half of your draw pile. Deal !D! damage."
+  },
+  "${modID}:Enflame": {
+    "NAME": "Enflame",
+    "DESCRIPTION": "Exhaust. NL Double an enemy's eleensts:Burn.",
+    "UPGRADE_DESCRIPTION": "Exhaust. NL Triple an enemy's eleensts:Burn."
+  },
+  "${modID}:StoneCrumble": {
+    "NAME": "Stone Crumble",
+    "DESCRIPTION": "Exhaust. NL Double an enemy's eleensts:Rasp.",
+    "UPGRADE_DESCRIPTION": "Exhaust. NL Triple an enemy's eleensts:Rasp."
+  },
+  "${modID}:Refractor": {
+    "NAME": "Refractor",
+    "DESCRIPTION": "Whenever you deal Attack damage to an enemy, also apply all debuffs on you to that enemy."
+  },
+  "${modID}:QuickJab": {
+    "NAME": "Quick Jab",
+    "DESCRIPTION": "eleensts:Combo_1. NL Deal !D! damage."
+  },
+  "${modID}:LowSweep": {
+    "NAME": "Low Sweep",
+    "DESCRIPTION": "eleensts:Combo_1. NL Deal !D! damage. Apply !M! Weak."
+  },
+  "${modID}:SparkKnuckle": {
+    "NAME": "Spark Knuckle",
+    "DESCRIPTION": "eleensts:Combo_1. NL Deal !D! damage. Inflict !M! eleensts:Burn."
+  },
+  "${modID}:GravelToss": {
+    "NAME": "Gravel Toss",
+    "DESCRIPTION": "eleensts:Combo_1. NL Deal !D! damage. Inflict !M! eleensts:Rasp."
+  },
+  "${modID}:IllusionFeint": {
+    "NAME": "Illusion Feint",
+    "DESCRIPTION": "eleensts:Combo_1. NL Gain !M!% eleensts:Dodge_Chance. Draw 1 card."
+  },
+  "${modID}:CrystalStance": {
+    "NAME": "Crystal Stance",
+    "DESCRIPTION": "eleensts:Combo_1. NL Gain !M! eleensts:Repel and !eleensts:ER! Earth Resonance."
+  },
+  "${modID}:CrossPunch": {
+    "NAME": "Cross Punch",
+    "DESCRIPTION": "Deal !D! damage. NL eleensts:Combo_2: Deal !M! additional damage and draw 1 card."
+  },
+  "${modID}:SideStep": {
+    "NAME": "Side Step",
+    "DESCRIPTION": "Gain 1 eleensts:Repel. NL eleensts:Combo_2: Gain 1 eleensts:Blink and !M!% eleensts:Dodge_Chance."
+  },
+  "${modID}:BlazingHook": {
+    "NAME": "Blazing Hook",
+    "DESCRIPTION": "Deal !D! damage. NL eleensts:Combo_2: Inflict !M! eleensts:Burn and gain eleensts:Astral_Fire."
+  },
+  "${modID}:ShatterKnee": {
+    "NAME": "Shatter Knee",
+    "DESCRIPTION": "Deal !D! damage. NL eleensts:Combo_2: Inflict !M! eleensts:Rasp and gain [E] ."
+  },
+  "${modID}:MirageDash": {
+    "NAME": "Mirage Dash",
+    "DESCRIPTION": "Deal !D! damage. NL eleensts:Combo_2: Gain !M! eleensts:Blink and draw 1 card."
+  },
+  "${modID}:EarthenElbow": {
+    "NAME": "Earthen Elbow",
+    "DESCRIPTION": "Deal !D! damage. NL eleensts:Combo_2: Gain !M! Earth Resonance."
+  },
+  "${modID}:CrystalRefraction": {
+    "NAME": "Crystal Refraction",
+    "DESCRIPTION": "Deal !D! damage to ALL enemies. NL eleensts:Combo_2: Deal !eleensts:BD! additional damage and gain !M! eleensts:Repel."
+  },
+  "${modID}:ThermalWeave": {
+    "NAME": "Thermal Weave",
+    "DESCRIPTION": "Inflict !M! eleensts:Burn and !M! eleensts:Rasp. NL eleensts:Combo_2: Inflict double the amount."
+  },
+  "${modID}:FeintFlurry": {
+    "NAME": "Feint Flurry",
+    "DESCRIPTION": "Deal !D! damage !M! times. NL eleensts:Combo_2: Hit 2 additional times."
+  },
+  "${modID}:PhantomPivot": {
+    "NAME": "Phantom Pivot",
+    "DESCRIPTION": "Gain 1 eleensts:Blink. NL eleensts:Combo_2: Gain !M! Energy and draw 2 cards."
+  },
+  "${modID}:Haymaker": {
+    "NAME": "Haymaker",
+    "DESCRIPTION": "Deal !D! damage. NL eleensts:Combo_3: Deal double damage."
+  },
+  "${modID}:TectonicUppercut": {
+    "NAME": "Tectonic Uppercut",
+    "DESCRIPTION": "Deal !D! damage. NL eleensts:Combo_3: Deal !eleensts:BD! additional damage and inflict !M! eleensts:Rasp."
+  },
+  "${modID}:SolarFlareKick": {
+    "NAME": "Solar Flare Kick",
+    "DESCRIPTION": "Deal !D! damage to ALL enemies. NL eleensts:Combo_3: Inflict !M! eleensts:Burn to ALL enemies and gain eleensts:Astral_Fire."
+  },
+  "${modID}:VanishingPalm": {
+    "NAME": "Vanishing Palm",
+    "DESCRIPTION": "Deal !D! damage. NL eleensts:Combo_3: Gain !M! eleensts:Blink and !eleensts:DC!% eleensts:Dodge_Chance."
+  },
+  "${modID}:ThermalShock": {
+    "NAME": "Thermal Shock",
+    "DESCRIPTION": "Deal !D! damage. NL eleensts:Combo_3: Trigger eleensts:Burn and eleensts:Rasp on the enemy !M! times."
+  },
+  "${modID}:CrystalNova": {
+    "NAME": "Crystal Nova",
+    "DESCRIPTION": "Deal !D! damage to ALL enemies. NL eleensts:Combo_3: Deal double damage ignoring Block and gain !M! eleensts:Repel."
+  },
+  "${modID}:PhantomBarrage": {
+    "NAME": "Phantom Barrage",
+    "DESCRIPTION": "Deal !D! damage !M! times. NL eleensts:Combo_3: Hit twice as many times and gain 20% eleensts:Dodge_Chance."
+  },
+  "${modID}:CataclysmFist": {
+    "NAME": "Cataclysm Fist",
+    "DESCRIPTION": "Deal !D! damage. NL eleensts:Combo_3: Gain !M! eleensts:Repel, 2 eleensts:Blink, and [E] [E] ."
+  },
+  "${modID}:StanceDancer": {
+    "NAME": "Stance Dancer",
+    "DESCRIPTION": "Whenever you trigger a eleensts:Combo_2 or eleensts:Combo_3 bonus, deal !M! damage to a random enemy."
+  },
+  "${modID}:FlowState": {
+    "NAME": "Flow State",
+    "DESCRIPTION": "Whenever you complete a eleensts:Combo_3 Finisher, gain [E] , draw 1 card, and gain 10% eleensts:Dodge_Chance."
+  },
+  "eleensts:PainterlyThrust": {
+    "NAME": "Painterly Thrust",
+    "DESCRIPTION": "eleensts:Combo_1. Deal !D! damage. Apply 1 eleensts:Black_Paint. Enter eleensts:Black_Paint_Stance."
+  },
+  "eleensts:Whiteout": {
+    "NAME": "Whiteout",
+    "DESCRIPTION": "eleensts:Combo_1. Deal !D! damage. Gain !B! Block. Apply 1 eleensts:White_Paint. Enter eleensts:White_Paint_Stance."
+  },
+  "eleensts:PainterlySlash": {
+    "NAME": "Painterly Slash",
+    "DESCRIPTION": "eleensts:Combo_2. Deal !D! damage. Apply 1 eleensts:Black_Paint. NL Combo 2: Deal !M! extra damage and apply 1 more eleensts:Black_Paint."
+  },
+  "eleensts:PainterlyUpper": {
+    "NAME": "Painterly Upper",
+    "DESCRIPTION": "eleensts:Combo_3. Deal !D! damage. Apply 2 eleensts:Black_Paint. NL Combo 3: Deal !M! extra damage and apply 2 Vulnerable."
+  },
+  "eleensts:CorrectionalJab": {
+    "NAME": "Correctional Jab",
+    "DESCRIPTION": "eleensts:Combo_2. Deal !D! damage. Apply 1 eleensts:White_Paint. NL Combo 2: Gain !B! Block and apply 1 more eleensts:White_Paint."
+  },
+  "eleensts:InkingMistake": {
+    "NAME": "Inking Mistake",
+    "DESCRIPTION": "eleensts:Combo_3. Deal !D! damage. Apply 2 eleensts:White_Paint. NL Combo 3: Deal !M! extra damage and apply 2 Weak."
+  },
+  "eleensts:BerserkRicky": {
+    "NAME": "Berserk",
+    "DESCRIPTION": "Enter eleensts:Berserk for !M! turns (deal 50% more damage and take 50% more damage).",
+    "UPGRADE_DESCRIPTION": "Enter eleensts:Berserk for !M! turns (deal 50% more damage and take 50% more damage). Draw 1 card."
+  },
+  "eleensts:PaintArmor": {
+    "NAME": "Paint Armor",
+    "DESCRIPTION": "At the end of your turn and when attacked while you have Block, paint enemies eleensts:White_Paint if your Block is Odd, or eleensts:Black_Paint if Even.",
+    "UPGRADE_DESCRIPTION": "Innate. NL At the end of your turn and when attacked while you have Block, paint enemies eleensts:White_Paint if your Block is Odd, or eleensts:Black_Paint if Even."
+  },
+  "eleensts:HasteRicky": {
+    "NAME": "Haste",
+    "DESCRIPTION": "Next turn, gain !M! [E]. Draw 1 card."
+  },
+  "eleensts:RagingStrikesRicky": {
+    "NAME": "Raging Strikes",
+    "DESCRIPTION": "Gain !M! Strength this turn. If eleensts:Berserk is active, gain 2 additional Strength."
+  },
+  "eleensts:HolyRicky": {
+    "NAME": "Holy",
+    "DESCRIPTION": "eleensts:Combo_1. eleensts:Light. Requires eleensts:White_Paint_Stance. NL Deal !D! damage."
+  },
+  "eleensts:HolyIV": {
+    "NAME": "Holy IV",
+    "DESCRIPTION": "eleensts:Combo_2. eleensts:Light. Requires eleensts:White_Paint_Stance. NL Deal !D! damage. NL Combo 2: Deal !M! extra damage and gain !B! Block."
+  },
+  "eleensts:GenesisRicky": {
+    "NAME": "Genesis",
+    "DESCRIPTION": "eleensts:Combo_3. eleensts:Light. Requires eleensts:White_Paint_Stance. NL Deal !D! damage to ALL enemies. NL Combo 3: Deal !M! extra damage and heal 6 HP."
+  },
+  "eleensts:DarkRicky": {
+    "NAME": "Dark",
+    "DESCRIPTION": "eleensts:Combo_1. eleensts:Dark. Requires eleensts:Black_Paint_Stance. NL Deal !D! damage."
+  },
+  "eleensts:DarkIV": {
+    "NAME": "Dark IV",
+    "DESCRIPTION": "eleensts:Combo_2. eleensts:Dark. Requires eleensts:Black_Paint_Stance. NL Deal !D! damage. NL Combo 2: Deal !M! extra damage and apply 2 Weak."
+  },
+  "eleensts:BlackHole": {
+    "NAME": "Black Hole",
+    "DESCRIPTION": "eleensts:Combo_3. eleensts:Dark. Requires eleensts:Black_Paint_Stance. NL Deal !D! damage to ALL enemies. NL Combo 3: Deal !M! extra damage and apply 2 eleensts:Black_Paint to ALL enemies."
+  },
+  "eleensts:OddGuard": {
+    "NAME": "Odd Guard",
+    "DESCRIPTION": "Gain !B! Block. If your Block becomes Odd, draw 1 card."
+  },
+  "eleensts:EvenGuard": {
+    "NAME": "Even Guard",
+    "DESCRIPTION": "Gain !B! Block. If your Block becomes Even, gain 1 [E] next turn."
+  },
+  "eleensts:BrushNudge": {
+    "NAME": "Brush Nudge",
+    "DESCRIPTION": "Gain !B! Block. Draw 1 card."
+  },
+  "eleensts:ParityShift": {
+    "NAME": "Parity Shift",
+    "DESCRIPTION": "Gain !B! Block. If your Block is now Odd, enter eleensts:White_Paint_Stance; otherwise enter eleensts:Black_Paint_Stance."
+  },
+  "eleensts:AsymmetricWard": {
+    "NAME": "Asymmetric Ward",
+    "DESCRIPTION": "Gain !B! Block. Apply 1 eleensts:White_Paint to ALL enemies."
+  },
+  "eleensts:SymmetricBulwark": {
+    "NAME": "Symmetric Bulwark",
+    "DESCRIPTION": "Gain !B! Block. Apply 1 eleensts:Black_Paint to ALL enemies."
+  },
+  "eleensts:OddStrike": {
+    "NAME": "Odd Strike",
+    "DESCRIPTION": "Deal !D! damage. If your Block is Odd, deal !M! extra damage and apply 1 eleensts:White_Paint."
+  },
+  "eleensts:EvenStrike": {
+    "NAME": "Even Strike",
+    "DESCRIPTION": "Deal !D! damage. If your Block is Even (and >0), deal !M! extra damage and apply 1 eleensts:Black_Paint."
+  },
+  "eleensts:ParityEngine": {
+    "NAME": "Parity Engine",
+    "DESCRIPTION": "At the end of your turn, if your Block is Odd, draw 1 extra card next turn. If Even (>0), gain 1 [E] next turn."
+  },
+  "eleensts:GildedFrame": {
+    "NAME": "Gilded Frame",
+    "DESCRIPTION": "If your Block is Even (>0), double your Block. Otherwise, gain !B! Block and 1 Blur. Exhaust."
+  },
+  "eleensts:ContrastSlash": {
+    "NAME": "Contrast Slash",
+    "DESCRIPTION": "Deal !D! damage. Flip the target's Paint color; if flipped, deal !M! extra damage."
+  },
+  "eleensts:InvertPalette": {
+    "NAME": "Invert Palette",
+    "DESCRIPTION": "Flip the Paint color of ALL painted enemies and swap your Paint Stance. Draw !M! card.",
+    "UPGRADE_DESCRIPTION": "Flip the Paint color of ALL painted enemies and swap your Paint Stance. Draw !M! cards."
+  },
+  "eleensts:Chiaroscuro": {
+    "NAME": "Chiaroscuro",
+    "DESCRIPTION": "Whenever you flip an enemy's Paint color, deal !M! damage to them."
+  },
+  "eleensts:NegativeSpace": {
+    "NAME": "Negative Space",
+    "DESCRIPTION": "Gain !B! Block. Flip the target's Paint color; if flipped, gain 1 [E]."
+  },
+  "eleensts:MonochromeBurst": {
+    "NAME": "Monochrome Burst",
+    "DESCRIPTION": "eleensts:Light. Deal !D! damage. If the target has eleensts:Black_Paint, flip it to eleensts:White_Paint and draw 2 cards."
+  },
+  "eleensts:EclipseStroke": {
+    "NAME": "Eclipse Stroke",
+    "DESCRIPTION": "eleensts:Dark. Deal !D! damage. If the target has eleensts:White_Paint, flip it to eleensts:Black_Paint and gain !B! Block."
+  },
+  "eleensts:DualToneFinale": {
+    "NAME": "Dual-Tone Finale",
+    "DESCRIPTION": "Deal !D! damage twice. Applies 1 eleensts:Black_Paint on the first hit and 1 eleensts:White_Paint on the second."
+  },
+  "eleensts:ColorCorrection": {
+    "NAME": "Color Correction",
+    "DESCRIPTION": "Swap between eleensts:White_Paint_Stance and eleensts:Black_Paint_Stance. Gain !B! Block."
+  },
+  "eleensts:PrismCanvas": {
+    "NAME": "Prism Canvas",
+    "DESCRIPTION": "Apply 1 eleensts:Black_Paint, then 1 eleensts:White_Paint, then 1 eleensts:Black_Paint to ALL enemies. Exhaust."
+  },
+  "eleensts:CadmiumDrip": {
+    "NAME": "Cadmium Drip",
+    "DESCRIPTION": "Apply !M! eleensts:Black_Paint. Enter eleensts:Black_Paint_Stance."
+  },
+  "eleensts:TitaniumWash": {
+    "NAME": "Titanium Wash",
+    "DESCRIPTION": "Apply !M! eleensts:White_Paint. Enter eleensts:White_Paint_Stance."
+  },
+  "eleensts:HeavyCoat": {
+    "NAME": "Heavy Coat",
+    "DESCRIPTION": "Apply !M! stacks of the target's current Paint color (or eleensts:Black_Paint if unpainted)."
+  },
+  "eleensts:CadmiumOverdrive": {
+    "NAME": "Cadmium Overdrive",
+    "DESCRIPTION": "eleensts:Cadmium triggers apply +!M! Poison (Dark) or +1 turn of eleensts:Crumble (Light).",
+    "UPGRADE_DESCRIPTION": "eleensts:Cadmium triggers apply +!M! Poison (Dark) or +2 turns of eleensts:Crumble (Light)."
+  },
+  "eleensts:ToxicPigment": {
+    "NAME": "Toxic Pigment",
+    "DESCRIPTION": "eleensts:Dark. Deal !D! damage. Apply 1 eleensts:Black_Paint. If the target has Poison, deal !M! extra damage."
+  },
+  "eleensts:ChalkShatter": {
+    "NAME": "Chalk Shatter",
+    "DESCRIPTION": "eleensts:Light. Deal !D! damage. Apply 1 eleensts:White_Paint. If the target has eleensts:Crumble, deal !M! extra damage."
+  },
+  "eleensts:SplatterBarrage": {
+    "NAME": "Splatter Barrage",
+    "DESCRIPTION": "Deal !D! damage to a random enemy 3 times, applying 1 Paint matching your Stance (default eleensts:Black_Paint) each hit."
+  },
+  "eleensts:Masterpiece": {
+    "NAME": "Masterpiece",
+    "DESCRIPTION": "Apply 3 eleensts:Black_Paint and 3 eleensts:White_Paint to ALL enemies, triggering eleensts:Cadmium twice. Exhaust."
+  },
+  "eleensts:CodexPage": {
+    "NAME": "Codex Page",
+    "DESCRIPTION": "Draw !M! cards. Discard 1 card."
+  },
+  "eleensts:Bookmark": {
+    "NAME": "Bookmark",
+    "DESCRIPTION": "Gain !B! Block. Next turn, draw 2 additional cards."
+  },
+  "eleensts:QuickIndex": {
+    "NAME": "Quick Index",
+    "DESCRIPTION": "Draw !M! cards. If you are in a Paint Stance, gain 1 [E]."
+  },
+  "eleensts:InkWell": {
+    "NAME": "Ink Well",
+    "DESCRIPTION": "At the start of your turn, draw 1 additional card.",
+    "UPGRADE_DESCRIPTION": "Innate. NL At the start of your turn, draw 1 additional card."
+  },
+  "eleensts:Transcribe": {
+    "NAME": "Transcribe",
+    "DESCRIPTION": "Gain !B! Block. Retain up to 2 cards this turn.",
+    "UPGRADE_DESCRIPTION": "Gain !B! Block. Retain up to 2 cards this turn. Draw 1 card."
+  },
+  "eleensts:SpellCopy": {
+    "NAME": "Spell Copy",
+    "DESCRIPTION": "The next eleensts:Light or eleensts:Dark Attack you play this turn is played twice."
+  },
+  "eleensts:CodexEcho": {
+    "NAME": "Codex Echo",
+    "DESCRIPTION": "The first eleensts:Light or eleensts:Dark Attack you play each turn is played twice."
+  },
+  "eleensts:AnnotatedStrike": {
+    "NAME": "Annotated Strike",
+    "DESCRIPTION": "Deal !D! damage. Draw !M! card.",
+    "UPGRADE_DESCRIPTION": "Deal !D! damage. Draw !M! cards."
+  },
+  "eleensts:ForbiddenChapter": {
+    "NAME": "Forbidden Chapter",
+    "DESCRIPTION": "Lose 3 HP. Draw !M! cards. Enter eleensts:Black_Paint_Stance. Exhaust."
+  },
+  "eleensts:IlluminatedText": {
+    "NAME": "Illuminated Text",
+    "DESCRIPTION": "Gain !B! Block. Draw 2 cards. Enter eleensts:White_Paint_Stance."
+  },
+  "eleensts:DiaRay": {
+    "NAME": "Dia Ray",
+    "DESCRIPTION": "eleensts:Light. Deal !D! damage. Enter eleensts:White_Paint_Stance."
+  },
+  "eleensts:Banish": {
+    "NAME": "Banish",
+    "DESCRIPTION": "eleensts:Light. Deal !D! damage to ALL enemies. Apply 1 Weak to ALL enemies."
+  },
+  "eleensts:CureBrush": {
+    "NAME": "Cure Brush",
+    "DESCRIPTION": "Heal !M! HP. Enter eleensts:White_Paint_Stance. Exhaust."
+  },
+  "eleensts:RadiantAegis": {
+    "NAME": "Radiant Aegis",
+    "DESCRIPTION": "Gain !B! Block. Enter eleensts:White_Paint_Stance. Your next eleensts:Light Attack deals +!M! damage."
+  },
+  "eleensts:BlindingFlash": {
+    "NAME": "Blinding Flash",
+    "DESCRIPTION": "Apply !M! Weak and 1 eleensts:White_Paint to ALL enemies."
+  },
+  "eleensts:ShadowBolt": {
+    "NAME": "Shadow Bolt",
+    "DESCRIPTION": "eleensts:Dark. Deal !D! damage. Enter eleensts:Black_Paint_Stance."
+  },
+  "eleensts:DrainInk": {
+    "NAME": "Drain Ink",
+    "DESCRIPTION": "eleensts:Dark. Deal !D! damage. If the target has eleensts:White_Paint, heal !M! HP. Exhaust."
+  },
+  "eleensts:UmbralWave": {
+    "NAME": "Umbral Wave",
+    "DESCRIPTION": "eleensts:Dark. Deal !D! damage to ALL enemies. Apply 1 eleensts:Black_Paint to ALL enemies."
+  },
+  "eleensts:AbyssalPact": {
+    "NAME": "Abyssal Pact",
+    "DESCRIPTION": "Lose 3 HP. Gain !M! [E]. Enter eleensts:Black_Paint_Stance. Exhaust."
+  },
+  "eleensts:TwilightVeil": {
+    "NAME": "Twilight Veil",
+    "DESCRIPTION": "Swap your Paint Stance. If eleensts:Berserk is active, gain 1 Intangible; otherwise gain !B! Block. Exhaust."
+  },
+  "eleensts:SpearSkewer": {
+    "NAME": "Spear Skewer",
+    "DESCRIPTION": "Deal !D! damage. If eleensts:Berserk is active, deal !M! extra damage."
+  },
+  "eleensts:FrenziedStroke": {
+    "NAME": "Frenzied Stroke",
+    "DESCRIPTION": "Deal !D! damage. If eleensts:Berserk is active, gain 1 [E] and draw 1 card."
+  },
+  "eleensts:BloodstainedCanvas": {
+    "NAME": "Bloodstained Canvas",
+    "DESCRIPTION": "While eleensts:Berserk is active, gain !M! Block whenever you play an Attack."
+  },
+  "eleensts:RecklessBrush": {
+    "NAME": "Reckless Brush",
+    "DESCRIPTION": "Deal !D! damage. Lose 3 HP. Enter eleensts:Black_Paint_Stance."
+  },
+  "eleensts:VanguardGuard": {
+    "NAME": "Vanguard Guard",
+    "DESCRIPTION": "Gain !B! Block. If eleensts:Berserk is active, gain !M! additional Block."
+  },
+  "eleensts:UnbridledFury": {
+    "NAME": "Unbridled Fury",
+    "DESCRIPTION": "Enter eleensts:Berserk for 2 turns. At the start of your turn, if eleensts:Berserk is active, gain !M! Strength."
+  },
+  "eleensts:FinalStroke": {
+    "NAME": "Final Stroke",
+    "DESCRIPTION": "Deal !D! damage. Deals +!M! damage for each Paint, Stance, eleensts:Crumble, or eleensts:Berserk effect on you and the target."
   }
 }
-

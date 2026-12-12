@@ -20,5 +20,27 @@
       " She unleashes a barrage of magic and fists upon the heart!",
       "Navigating an unlit street, you come across several hooded figures in the midst of a dark ritual. As you approach, they turn in eerie unison. The tallest bares fanged teeth and extends a long, pale hand toward you. NL ~\"Join~ ~us,~ ~spiced~ ~one,~ ~and~ ~feel~ ~the~ ~warmth~ ~of~ ~the~ ~Spire.\"~"
     ]
+  },
+  "${modID}:melba": {
+    "NAMES":[
+      "The Tavernkeepess",
+      "the Tavernkeepess"
+    ],
+    "TEXT": [
+        "A Slimeclops Tavernkeepess that has a lot more merriment than you'd think.",
+        " She unleashes a barrage of magic and pummeling upon the heart!",
+        "Navigating an unlit street, you come across several hooded figures in the midst of a dark ritual. As you approach, they turn in eerie unison. The tallest bares fanged teeth and extends a long, pale hand toward you. NL ~\"Join~ ~us,~ ~slime~ ~one,~ ~and~ ~feel~ ~the~ ~warmth~ ~of~ ~the~ ~Spire.\"~"
+    ]
+  },
+  "${modID}:ricky": {
+    "NAMES":[
+      "The Codexkeeper",
+      "the Codexkeeper"
+    ],
+    "TEXT": [
+      "A nimble fox with two twinned tails.",
+      " He pierces and slashes at the heart with all his might!",
+      "Navigating an unlit street, you come across several hooded figures in the midst of a dark ritual. As you approach, they turn in eerie unison. The tallest bares fanged teeth and extends a long, pale hand toward you. NL ~\"Join~ ~us,~ ~foxed~ ~one,~ ~and~ ~feel~ ~the~ ~warmth~ ~of~ ~the~ ~Spire.\"~"
+    ]
   }
 }

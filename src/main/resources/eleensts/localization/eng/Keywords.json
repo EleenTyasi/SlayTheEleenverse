@@ -34,5 +34,149 @@
     ],
     "DESCRIPTION": "At the start of its turn, the target loses HP equal to its Dia. Dia does not decay.",
     "COLOR": "fff3b0"
+  },
+  {
+    "PROPER_NAME": "Repel",
+    "NAMES": [
+      "repel"
+    ],
+    "DESCRIPTION": "Replaces Block for Bonnie. Each stack halves an incoming Attack's damage and sends the other half back to the attacker. Clears at the start of your next turn.",
+    "COLOR": "4bcde1"
+  },
+  {
+    "PROPER_NAME": "Dodge Chance",
+    "NAMES": [
+      "dodge chance",
+      "dodge_chance"
+    ],
+    "DESCRIPTION": "Percentage chance (max 75%) to completely avoid an incoming Attack. Accumulated as Bonnie deals Attack damage; halved after dodging.",
+    "COLOR": "7ef2d4"
+  },
+  {
+    "PROPER_NAME": "Burn",
+    "NAMES": [
+      "burn"
+    ],
+    "DESCRIPTION": "Reduces the target's Attack damage by 25% (like Weak) and deals HP loss equal to stacks at the start of its turn, decaying by 1.",
+    "COLOR": "ff6b35"
+  },
+  {
+    "PROPER_NAME": "Rasp",
+    "NAMES": [
+      "rasp"
+    ],
+    "DESCRIPTION": "Increases Attack damage the target takes by 50% (like Vulnerable) and deals HP loss equal to stacks at the start of its turn, decaying by 1.",
+    "COLOR": "c7a66b"
+  },
+  {
+    "PROPER_NAME": "Blink",
+    "NAMES": [
+      "blink"
+    ],
+    "DESCRIPTION": "Nullifies incoming Attack hits (1 stack per hit).",
+    "COLOR": "a8e6ff"
+  },
+  {
+    "PROPER_NAME": "Combo 1",
+    "NAMES": [
+      "combo 1",
+      "combo_1"
+    ],
+    "DESCRIPTION": "Starts a branching Combo chain at Step 1, enabling any Combo 2 card. Playing a non-combo card drops the chain.",
+    "COLOR": "ffd166"
+  },
+  {
+    "PROPER_NAME": "Combo 2",
+    "NAMES": [
+      "combo 2",
+      "combo_2"
+    ],
+    "DESCRIPTION": "If at Combo Step 1, triggers its Combo bonus and advances to Step 2, enabling any Combo 3 Finisher. Playing a non-combo card drops the chain.",
+    "COLOR": "ff9f1c"
+  },
+  {
+    "PROPER_NAME": "Combo 3",
+    "NAMES": [
+      "combo 3",
+      "combo_3"
+    ],
+    "DESCRIPTION": "If at Combo Step 2, triggers its Finisher bonus and completes the Combo chain.",
+    "COLOR": "ff595e"
+  },
+  {
+    "PROPER_NAME": "Black Paint",
+    "NAMES": [
+      "black paint",
+      "black_paint"
+    ],
+    "DESCRIPTION": "Enemy takes 50% more damage from Light Attacks. Overwrites White Paint. Every 3 stacks triggers Cadmium (6 Poison).",
+    "COLOR": "8a4fff"
+  },
+  {
+    "PROPER_NAME": "White Paint",
+    "NAMES": [
+      "white paint",
+      "white_paint"
+    ],
+    "DESCRIPTION": "Enemy takes 50% more damage from Dark Attacks. Overwrites Black Paint. Every 3 stacks triggers Cadmium (2 Crumble).",
+    "COLOR": "f4f1de"
+  },
+  {
+    "PROPER_NAME": "White Paint Stance",
+    "NAMES": [
+      "white paint stance",
+      "white_paint_stance"
+    ],
+    "DESCRIPTION": "Enables Holy spells. Grants +2 Block from cards and +2 damage on Light Attacks. Replaces Black Paint Stance.",
+    "COLOR": "fff8dc"
+  },
+  {
+    "PROPER_NAME": "Black Paint Stance",
+    "NAMES": [
+      "black paint stance",
+      "black_paint_stance"
+    ],
+    "DESCRIPTION": "Enables Dark spells. Grants +2 damage on Dark and Physical Attacks. Replaces White Paint Stance.",
+    "COLOR": "9b5de5"
+  },
+  {
+    "PROPER_NAME": "Light",
+    "NAMES": [
+      "light"
+    ],
+    "DESCRIPTION": "Light Attack. Deals +2 damage in White Paint Stance and 50% more damage to enemies with Black Paint.",
+    "COLOR": "ffe66d"
+  },
+  {
+    "PROPER_NAME": "Dark",
+    "NAMES": [
+      "dark"
+    ],
+    "DESCRIPTION": "Dark Attack. Deals +2 damage in Black Paint Stance and 50% more damage to enemies with White Paint.",
+    "COLOR": "b5179e"
+  },
+  {
+    "PROPER_NAME": "Berserk",
+    "NAMES": [
+      "berserk"
+    ],
+    "DESCRIPTION": "Deal 50% more Attack damage and take 50% more Attack damage while active.",
+    "COLOR": "ff4d4d"
+  },
+  {
+    "PROPER_NAME": "Crumble",
+    "NAMES": [
+      "crumble"
+    ],
+    "DESCRIPTION": "Reduces the target's maximum Block to 1 while active.",
+    "COLOR": "d4a373"
+  },
+  {
+    "PROPER_NAME": "Cadmium",
+    "NAMES": [
+      "cadmium"
+    ],
+    "DESCRIPTION": "Applying 3 stacks of the same Paint color to an enemy triggers a bonus status: 6 Poison for Black Paint, or 2 Crumble for White Paint.",
+    "COLOR": "ff9f1c"
   }
 ]

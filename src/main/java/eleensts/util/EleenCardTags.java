@@ -10,6 +10,24 @@ public class EleenCardTags {
     @SpireEnum
     public static AbstractCard.CardTags PHYSICAL;
 
+    @SpireEnum
+    public static AbstractCard.CardTags EARTH;
+
+    @SpireEnum
+    public static AbstractCard.CardTags COMBO_1;
+
+    @SpireEnum
+    public static AbstractCard.CardTags COMBO_2;
+
+    @SpireEnum
+    public static AbstractCard.CardTags COMBO_3;
+
+    @SpireEnum
+    public static AbstractCard.CardTags LIGHT;
+
+    @SpireEnum
+    public static AbstractCard.CardTags DARK;
+
     public static boolean isPhysicalAttack(AbstractCard card) {
         if (card == null || card.type != AbstractCard.CardType.ATTACK) {
             return false;

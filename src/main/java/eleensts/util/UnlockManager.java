@@ -3,7 +3,9 @@ package eleensts.util;
 import com.evacipated.cardcrawl.modthespire.lib.SpireConfig;
 import com.megacrit.cardcrawl.characters.AbstractPlayer;
 import eleensts.BasicMod;
+import eleensts.character.Bonnie;
 import eleensts.character.Eleen;
+import eleensts.character.Ricky;
 
 import java.io.IOException;
 import java.util.Properties;
@@ -107,9 +109,10 @@ public class UnlockManager {
     public static void onAct1Cleared(AbstractPlayer.PlayerClass playerClass) {
         if (playerClass == Eleen.Meta.ELEEN) {
             unlock(CHAR_BONNIE);
+        } else if (playerClass == Bonnie.Meta.BONNIE) {
+            unlock(CHAR_RICKY);
+        } else if (playerClass == Ricky.Meta.RICKY) {
+            unlock(CHAR_MELBA);
         }
-        // As Bonnie and Ricky are added:
-        // else if (playerClass == Bonnie.Meta.BONNIE) { unlock(CHAR_RICKY); }
-        // else if (playerClass == Ricky.Meta.RICKY) { unlock(CHAR_MELBA); }
     }
 }

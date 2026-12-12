@@ -7,11 +7,18 @@ import basemod.ModPanel;
 import basemod.eventUtil.AddEventParams;
 import basemod.interfaces.*;
 import com.megacrit.cardcrawl.helpers.FontHelper;
+import eleensts.character.Bonnie;
 import eleensts.character.Eleen;
+import eleensts.character.Melba;
+import eleensts.character.Ricky;
 import eleensts.events.MemoryFlinchEvent;
 import eleensts.events.TemporalSightingEvent;
 import eleensts.powers.AssistEnergyPower;
 import eleensts.relics.HealersNeedlegun;
+import eleensts.relics.IllusionistsKnuckles;
+import eleensts.relics.KitsunesScarf;
+import eleensts.relics.NineTailedScarf;
+import eleensts.relics.PhantomKnuckles;
 import eleensts.relics.PlushmageConfidence;
 import eleensts.relics.PlushmagicProgenitor;
 import eleensts.util.AssistHelper;
@@ -75,6 +82,9 @@ public class BasicMod implements
         new BasicMod();
 
         Eleen.Meta.registerColor();
+        Bonnie.Meta.registerColor();
+        Ricky.Meta.registerColor();
+        Melba.Meta.registerColor();
     }
 
     public BasicMod() {
@@ -158,6 +168,10 @@ public class BasicMod implements
         BaseMod.addRelicToCustomPool(new PlushmagicProgenitor(), Eleen.Meta.CARD_COLOR);
         BaseMod.addRelicToCustomPool(new HealersNeedlegun(), Eleen.Meta.CARD_COLOR);
         BaseMod.addRelicToCustomPool(new PlushmageConfidence(), Eleen.Meta.CARD_COLOR);
+        BaseMod.addRelicToCustomPool(new IllusionistsKnuckles(), Bonnie.Meta.CARD_COLOR);
+        BaseMod.addRelicToCustomPool(new PhantomKnuckles(), Bonnie.Meta.CARD_COLOR);
+        BaseMod.addRelicToCustomPool(new KitsunesScarf(), Ricky.Meta.CARD_COLOR);
+        BaseMod.addRelicToCustomPool(new NineTailedScarf(), Ricky.Meta.CARD_COLOR);
     }
     @Override
     public void receiveEditStrings() {
@@ -238,6 +252,9 @@ public class BasicMod implements
     @Override
     public void receiveEditCharacters() {
         Eleen.Meta.registerCharacter();
+        Bonnie.Meta.registerCharacter();
+        Ricky.Meta.registerCharacter();
+        Melba.Meta.registerCharacter();
     }
 
     @Override

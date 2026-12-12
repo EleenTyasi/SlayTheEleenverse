@@ -20,5 +20,35 @@
     "DESCRIPTIONS": [
       "Vorpal Needle and Vorpal Needle+ cost 0 [E]."
     ]
+  },
+  "eleensts:IllusionistsKnuckles": {
+    "NAME": "Illusionist's Knuckles",
+    "FLAVOR": "Low on mana, high on tricks—a quick feint buys all the time she needs.",
+    "DESCRIPTIONS": [
+      "Start Turn 1 with 1 less Energy. At the start of combat, gain #b15% #yDodge #yChance and #b1 #yBlink."
+    ]
+  },
+  "eleensts:PhantomKnuckles": {
+    "NAME": "Phantom Knuckles",
+    "FLAVOR": "When the trick is good enough, the mana follows.",
+    "DESCRIPTIONS": [
+      "Replaces Illusionist's Knuckles.",
+      "Start Turn 1 with 1 extra Energy. At the start of combat, gain #b25% #yDodge #yChance and #b2 #yBlink."
+    ]
+  },
+  "eleensts:KitsunesScarf": {
+    "NAME": "Kitsune's Scarf",
+    "FLAVOR": "Woven with shifting ink-threads that tighten into a ward the first time a brushstroke lands.",
+    "DESCRIPTIONS": [
+      "The first time you paint each enemy in combat, gain #yBlock equal to the number of cards in your deck."
+    ]
+  },
+  "eleensts:NineTailedScarf": {
+    "NAME": "Nine-Tailed Scarf",
+    "FLAVOR": "Every stroke and inversion weaves another layer of living parchment around its keeper.",
+    "DESCRIPTIONS": [
+      "Replaces Kitsune's Scarf.",
+      "At the start of combat, draw #b1 card. Gain #yBlock equal to the number of cards in your deck the first time you paint each enemy AND whenever you flip an enemy's Paint color."
+    ]
   }
 }

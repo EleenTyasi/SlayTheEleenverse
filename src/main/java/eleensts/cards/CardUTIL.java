@@ -11,7 +11,10 @@ import com.megacrit.cardcrawl.core.Settings;
 import com.megacrit.cardcrawl.localization.CardStrings;
 import com.megacrit.cardcrawl.monsters.AbstractMonster;
 import eleensts.BasicMod;
+import eleensts.character.Bonnie;
 import eleensts.character.Eleen;
+import eleensts.character.Melba;
+import eleensts.character.Ricky;
 import eleensts.util.TriFunction;
 
 import java.util.HashMap;
@@ -90,10 +93,10 @@ public abstract class CardUTIL extends CustomCard {
     }
 
     private static String resolveCharacterFolder(CardColor color) {
-        if (color == Eleen.Meta.CARD_COLOR) {
-            return "eleen";
-        }
-        // Add Bonnie, Ricky, Melba here as their characters are created
+        if (color == Eleen.Meta.CARD_COLOR) return "eleen";
+        if (color == Bonnie.Meta.CARD_COLOR) return "bonnie";
+        if (color == Ricky.Meta.CARD_COLOR) return "ricky";
+        if (color == Melba.Meta.CARD_COLOR) return "melba";
         return null;
     }
 
